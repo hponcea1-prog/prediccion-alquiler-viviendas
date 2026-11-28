@@ -7,12 +7,14 @@ from __future__ import annotations
 import html
 import json
 import math
+import urllib.parse
 from pathlib import Path
 
 import joblib
 import numpy as np
 import pandas as pd
 import streamlit as st
+import streamlit.components.v1 as components
 
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_PATH = BASE_DIR / "modelo" / "pipeline_gradient_boosting.joblib"
@@ -44,7 +46,112 @@ CV_MAE = 988.99
 CV_RMSE = 3591.81
 CV_R2 = 0.2712
 
+# Fotos referenciales (Unsplash, licencia libre). No corresponden a inmuebles reales del dataset.
+FOTOS = {
+    "fachada_APARTMENT": ["1545324418-cc1a3fa10c00", "1460317442991-0ec209397118",
+                          "1574362848149-11496d93a7c7", "1515263487990-61b07816b324"],
+    "fachada_HOUSE": ["1568605114967-8130f3a36994", "1600585154340-be6161a56a0c",
+                      "1600047509807-ba8f99d2cdde", "1449844908441-8829872d2607"],
+    "fachada_PH": ["1567496898669-ee935f5f647a", "1600566753190-17f0baa2a6c3"],
+    "local": ["1497366216548-37526070297c", "1441986300917-64674bd600d8",
+              "1567958451986-2de427a4a0be", "1604719312566-8912e9227c6a"],
+    "sala": ["1502672260266-1c1ef2d93688", "1522708323590-d24dbb6b0267", "1493809842364-78817add7ffb",
+             "1600607687939-ce8a6c25118c", "1600210492486-724fe5c67fb0", "1560448204-e02f11c3d0e2"],
+    "comedor": ["1617806118233-18e1de247200"],
+    "cocina": ["1484154218962-a197022b5858", "1556911220-bff31c812dba", "1507089947368-19c1da9775ae"],
+    "dormitorio": ["1540518614846-7eded433c457", "1616594039964-ae9021a400a0",
+                   "1595526114035-0d45ed16cfbf", "1631049307264-da0ec9d70304"],
+    "bano": ["1552321554-5fefe8c9ef14", "1584622650111-993a426fbf0a",
+             "1620626011761-996317b8d101", "1507652313519-d4e9174996dd"],
+    "exterior_HOUSE": ["1600573472550-8090b5e0745e"],
+}
+
+# Nombres de zona del dataset -> texto que Google Maps entiende mejor.
+ZONA_MAPS = {
+    "Capital Federal": "Ciudad Autónoma de Buenos Aires",
+    "Bs.As. G.B.A. Zona Norte": "Gran Buenos Aires",
+    "Bs.As. G.B.A. Zona Oeste": "Gran Buenos Aires",
+    "Bs.As. G.B.A. Zona Sur": "Gran Buenos Aires",
+    "Buenos Aires Costa Atlántica": "Provincia de Buenos Aires",
+    "Buenos Aires Interior": "Provincia de Buenos Aires",
+}
+
 st.set_page_config(page_title="Estimador de alquileres", page_icon="🏠", layout="wide")
+
+
+def foto_url(photo_id: str, width: int = 900) -> str:
+    return f"https://images.unsplash.com/photo-{photo_id}?auto=format&fit=crop&w={width}&q=70"
+
+
+def armar_galeria(tipo: str, ambientes: int, banos: int, semilla: str) -> list[dict]:
+    """Devuelve las fotos referenciales según tipo de inmueble, ambientes y baños."""
+    desfase = sum(ord(c) for c in semilla)
+
+    def tomar(categoria: str, i: int = 0) -> str:
+        lista = FOTOS[categoria]
+        return lista[(desfase + i) % len(lista)]
+
+    if tipo == "STORE":
+        fotos = [{"id": tomar("local", i), "titulo": t}
+                 for i, t in enumerate(["Salón principal", "Área de exhibición", "Vista interior", "Espacio comercial"])]
+        fotos.append({"id": tomar("bano"), "titulo": "Baño"})
+        return fotos
+
+    fotos = [{"id": tomar(f"fachada_{tipo}"), "titulo": "Fachada"},
+             {"id": tomar("sala"), "titulo": "Sala de estar"}]
+    if ambientes >= 4:
+        fotos.append({"id": tomar("comedor"), "titulo": "Comedor"})
+    fotos.append({"id": tomar("cocina"), "titulo": "Cocina"})
+    # En Argentina "ambientes" incluye la sala: dormitorios ≈ ambientes - 1.
+    dormitorios = max(ambientes - 1, 1)
+    for i in range(min(dormitorios, len(FOTOS["dormitorio"]))):
+        fotos.append({"id": FOTOS["dormitorio"][i], "titulo": f"Dormitorio {i + 1}"})
+    for i in range(min(banos, len(FOTOS["bano"]))):
+        fotos.append({"id": FOTOS["bano"][(desfase + i) % len(FOTOS["bano"])],
+                      "titulo": "Baño" if banos == 1 else f"Baño {i + 1}"})
+    if tipo == "HOUSE":
+        fotos.append({"id": tomar("exterior_HOUSE"), "titulo": "Patio / exterior"})
+    return fotos
+
+
+def _mover_foto(paso: int, total: int) -> None:
+    st.session_state.foto_sel = ((st.session_state.get("foto_sel") or 0) + paso) % total
+
+
+@st.dialog("Fotos referenciales", width="large")
+def ver_fotos(fotos: list[dict]) -> None:
+    total = len(fotos)
+    if st.session_state.get("foto_sel") is None:
+        st.session_state.foto_sel = 0
+    i = st.session_state.foto_sel % total
+    st.markdown(
+        f'<img src="{foto_url(fotos[i]["id"], 1400)}" alt="{esc(fotos[i]["titulo"])}" '
+        'style="width:100%;height:58vh;object-fit:cover;border-radius:12px;display:block">',
+        unsafe_allow_html=True,
+    )
+    c1, c2, c3 = st.columns([1, 3, 1], vertical_alignment="center")
+    c1.button("◀ Anterior", on_click=_mover_foto, args=(-1, total), width="stretch")
+    c2.markdown(f'<div style="text-align:center;color:#4B5563"><b>{esc(fotos[i]["titulo"])}</b>'
+                f' · {i + 1} / {total}</div>', unsafe_allow_html=True)
+    c3.button("Siguiente ▶", on_click=_mover_foto, args=(1, total), width="stretch")
+    st.pills("Ir a la foto", options=list(range(total)), format_func=lambda k: fotos[k]["titulo"],
+             key="foto_sel", label_visibility="collapsed")
+    st.caption("Imágenes ilustrativas de Unsplash; no corresponden al inmueble real.")
+
+
+def consulta_maps(fila: dict) -> tuple[str, int]:
+    """Texto de búsqueda y zoom para Google Maps."""
+    if not math.isnan(fila["lat"]):
+        return f'{fila["lat"]},{fila["lon"]}', 15
+    lugar = fila["place_name"] if isinstance(fila["place_name"], str) else None
+    zona = fila["state_name"] if isinstance(fila["state_name"], str) else None
+    zona_txt = ZONA_MAPS.get(zona, zona) if zona else None
+    partes = [p for p in (lugar, zona_txt, "Argentina") if p]
+    if lugar:
+        return ", ".join(partes), 13
+    if zona:
+        return ", ".join(partes), 9
+    return "Argentina", 4
 
 
 # --------------------------------------------------------------------------- #
@@ -114,6 +221,23 @@ header[data-testid="stHeader"]{background:transparent;height:0}
 .chip{border:1px solid #D1D5DB;border-radius:6px;padding:3px 10px;font-size:.82rem;color:#374151;background:#fff}
 .listing .desc{color:#4B5563;font-size:.88rem;border-top:1px solid var(--line);padding-top:12px}
 
+.section-title .sub{font-size:.9rem;font-weight:500;color:var(--muted);margin-left:8px}
+
+/* Mosaico de fotos (estilo galería de aviso) */
+.mosaic{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:170px 170px;gap:10px;
+  border-radius:16px;overflow:hidden;margin-bottom:12px}
+.mosaic .tile{position:relative;overflow:hidden;background:#E5E7EB}
+.mosaic .t0{grid-row:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.mosaic .tile:hover img{transform:scale(1.04)}
+.mosaic .tile span{position:absolute;left:10px;bottom:10px;background:rgba(17,24,39,.72);color:#fff;
+  font-size:.78rem;padding:3px 9px;border-radius:6px}
+.mosaic .more{position:absolute;inset:0;background:rgba(17,24,39,.55);color:#fff;font-weight:700;
+  font-size:1.25rem;display:grid;place-items:center}
+.st-key-maps_box iframe{border:0 !important;border-radius:16px;box-shadow:0 4px 16px rgba(17,24,39,.08)}
+.maps-link{color:var(--accent) !important;font-weight:600;text-decoration:none;font-size:.92rem}
+.maps-note{color:var(--muted);font-size:.85rem}
+
 /* Tarjetas informativas */
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:8px}
 .info{display:flex;gap:16px;border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff}
@@ -130,6 +254,9 @@ header[data-testid="stHeader"]{background:transparent;height:0}
   .st-key-search_card{margin:-92px 6px 0;padding:16px}
   .listing{flex-direction:column}.listing .media{flex-basis:160px;min-height:160px}
   .cards{grid-template-columns:1fr}
+  .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:200px 120px}
+  .mosaic .t0{grid-column:span 2;grid-row:auto}
+  .mosaic .t3,.mosaic .t4{display:none}
 }
 </style>
 """
@@ -357,12 +484,60 @@ else:
             st.dataframe(res["X"], width="stretch", hide_index=True)
 
     with col_side:
-        if not math.isnan(fila["lat"]):
-            st.map(pd.DataFrame({"lat": [fila["lat"]], "lon": [fila["lon"]]}), zoom=12, height=250,
-                   color="#F25C05")
         st.metric("Precisión media del modelo (MAE)", fmt_usd(CV_MAE))
         st.metric("R² en validación cruzada", f"{CV_R2:.2f}")
         st.caption("El error crece en alquileres de precio muy alto, que son poco frecuentes en los datos.")
+
+    # ---------------- Galería de fotos referenciales ---------------- #
+    fotos = armar_galeria(fila["Tipo_Propiedad_Limpia"], fila["Num_Ambientes"], fila["Num_Banos"], lugar)
+    visibles = fotos[:5]
+    restantes = len(fotos) - len(visibles)
+    tiles = []
+    for k, foto in enumerate(visibles):
+        extra = (f'<div class="more">+{restantes} fotos</div>'
+                 if k == len(visibles) - 1 and restantes > 0 else "")
+        tiles.append(
+            f'<div class="tile t{k}"><img src="{foto_url(foto["id"], 1000 if k == 0 else 500)}" '
+            f'alt="{esc(foto["titulo"])}" loading="lazy"><span>{esc(foto["titulo"])}</span>{extra}</div>'
+        )
+    dormitorios = max(fila["Num_Ambientes"] - 1, 1) if fila["Tipo_Propiedad_Limpia"] != "STORE" else 0
+    detalle = (f'{fila["Num_Ambientes"]} ambientes · {dormitorios} '
+               f'{"dormitorio" if dormitorios == 1 else "dormitorios"} · {fila["Num_Banos"]} '
+               f'{"baño" if fila["Num_Banos"] == 1 else "baños"}') if dormitorios else "Local comercial"
+    st.markdown(
+        f'<div class="section-title">Fotos referenciales <span class="sub">{esc(detalle)}</span></div>'
+        f'<div class="mosaic n{len(visibles)}">{"".join(tiles)}</div>',
+        unsafe_allow_html=True,
+    )
+    b1, b2 = st.columns([1, 2.6], vertical_alignment="center")
+    with b1:
+        if st.button(f"📷 Ver todas las fotos ({len(fotos)})", width="stretch"):
+            st.session_state.foto_sel = 0
+            ver_fotos(fotos)
+    with b2:
+        st.caption("Imágenes ilustrativas (Unsplash) según el tipo de inmueble y su distribución; "
+                   "no corresponden a la vivienda real.")
+
+    # ---------------- Mapa de Google Maps ---------------- #
+    consulta, zoom = consulta_maps(fila)
+    q = urllib.parse.quote(consulta)
+    st.markdown(
+        f'<div class="section-title">Ubicación <span class="sub">{esc(consulta)}</span></div>',
+        unsafe_allow_html=True,
+    )
+    maps_embed = f"https://maps.google.com/maps?q={q}&z={zoom}&hl=es&output=embed"
+    with st.container(key="maps_box"):
+        if hasattr(st, "iframe"):
+            st.iframe(maps_embed, height=380)
+        else:  # versiones anteriores de Streamlit
+            components.iframe(maps_embed, height=380)
+    st.markdown(
+        f'<a class="maps-link" href="https://www.google.com/maps/search/?api=1&query={q}" '
+        'target="_blank" rel="noopener">Abrir en Google Maps ↗</a>'
+        + ("" if not math.isnan(fila["lat"]) else
+           '<span class="maps-note"> · Ubicación general de la localidad, no la dirección exacta.</span>'),
+        unsafe_allow_html=True,
+    )
 
 
 # --------------------------------------------------------------------------- #
