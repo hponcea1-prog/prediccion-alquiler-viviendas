@@ -1,0 +1,4240 @@
+{
+ "Bs.As. G.B.A. Zona Norte": {
+  "lat": -34.46989,
+  "lon": -58.64829,
+  "avisos": 3117,
+  "localidades": {
+   "Nordelta": {
+    "lat": -34.40264,
+    "lon": -58.64985,
+    "coords_propias": true,
+    "avisos": 379,
+    "mediana_usd": 1042.0,
+    "dudosa": false
+   },
+   "Pilar": {
+    "lat": -34.43706,
+    "lon": -58.84873,
+    "coords_propias": true,
+    "avisos": 269,
+    "mediana_usd": 914.0,
+    "dudosa": false
+   },
+   "Olivos": {
+    "lat": -34.50815,
+    "lon": -58.48103,
+    "coords_propias": true,
+    "avisos": 212,
+    "mediana_usd": 1273.0,
+    "dudosa": false
+   },
+   "Tigre": {
+    "lat": -34.4251,
+    "lon": -58.59222,
+    "coords_propias": true,
+    "avisos": 197,
+    "mediana_usd": 1219.0,
+    "dudosa": false
+   },
+   "Martínez": {
+    "lat": -34.48919,
+    "lon": -58.49979,
+    "coords_propias": true,
+    "avisos": 172,
+    "mediana_usd": 1799.0,
+    "dudosa": false
+   },
+   "San Miguel": {
+    "lat": -34.54196,
+    "lon": -58.71392,
+    "coords_propias": true,
+    "avisos": 172,
+    "mediana_usd": 424.0,
+    "dudosa": false
+   },
+   "San Isidro": {
+    "lat": -34.47258,
+    "lon": -58.51947,
+    "coords_propias": true,
+    "avisos": 147,
+    "mediana_usd": 1226.0,
+    "dudosa": false
+   },
+   "Benavidez": {
+    "lat": -34.41699,
+    "lon": -58.70583,
+    "coords_propias": true,
+    "avisos": 118,
+    "mediana_usd": 2392.0,
+    "dudosa": false
+   },
+   "Vicente López": {
+    "lat": -34.5236,
+    "lon": -58.47586,
+    "coords_propias": true,
+    "avisos": 112,
+    "mediana_usd": 1207.0,
+    "dudosa": false
+   },
+   "San Fernando": {
+    "lat": -34.44172,
+    "lon": -58.557,
+    "coords_propias": true,
+    "avisos": 95,
+    "mediana_usd": 667.0,
+    "dudosa": false
+   },
+   "Acassuso": {
+    "lat": -34.4734,
+    "lon": -58.50227,
+    "coords_propias": true,
+    "avisos": 83,
+    "mediana_usd": 1717.0,
+    "dudosa": false
+   },
+   "San Martín": {
+    "lat": -34.55658,
+    "lon": -58.55671,
+    "coords_propias": true,
+    "avisos": 70,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Beccar": {
+    "lat": -34.46131,
+    "lon": -58.53142,
+    "coords_propias": true,
+    "avisos": 61,
+    "mediana_usd": 1213.0,
+    "dudosa": false
+   },
+   "Florida": {
+    "lat": -34.533,
+    "lon": -58.48998,
+    "coords_propias": true,
+    "avisos": 58,
+    "mediana_usd": 608.0,
+    "dudosa": false
+   },
+   "Victoria": {
+    "lat": -34.45273,
+    "lon": -58.5404,
+    "coords_propias": true,
+    "avisos": 53,
+    "mediana_usd": 1533.0,
+    "dudosa": false
+   },
+   "La Lucila": {
+    "lat": -34.49646,
+    "lon": -58.48448,
+    "coords_propias": true,
+    "avisos": 52,
+    "mediana_usd": 1494.0,
+    "dudosa": false
+   },
+   "Villa Ballester": {
+    "lat": -34.54719,
+    "lon": -58.55631,
+    "coords_propias": true,
+    "avisos": 52,
+    "mediana_usd": 394.0,
+    "dudosa": false
+   },
+   "Santa Barbara Barrio Cerrado": {
+    "lat": -34.44418,
+    "lon": -58.63091,
+    "coords_propias": true,
+    "avisos": 51,
+    "mediana_usd": 1462.0,
+    "dudosa": false
+   },
+   "Escobar": {
+    "lat": -34.38916,
+    "lon": -58.74355,
+    "coords_propias": true,
+    "avisos": 46,
+    "mediana_usd": 990.0,
+    "dudosa": false
+   },
+   "José C Paz": {
+    "lat": -34.52373,
+    "lon": -58.75118,
+    "coords_propias": true,
+    "avisos": 44,
+    "mediana_usd": 319.0,
+    "dudosa": false
+   },
+   "Muñiz": {
+    "lat": -34.55017,
+    "lon": -58.7025,
+    "coords_propias": true,
+    "avisos": 40,
+    "mediana_usd": 370.0,
+    "dudosa": false
+   },
+   "Rincón de Milberg": {
+    "lat": -34.41247,
+    "lon": -58.59499,
+    "coords_propias": true,
+    "avisos": 34,
+    "mediana_usd": 2438.0,
+    "dudosa": false
+   },
+   "Bella Vista": {
+    "lat": -34.5583,
+    "lon": -58.69026,
+    "coords_propias": true,
+    "avisos": 32,
+    "mediana_usd": 515.0,
+    "dudosa": false
+   },
+   "Barrio Los Alisos": {
+    "lat": -34.40264,
+    "lon": -58.66848,
+    "coords_propias": true,
+    "avisos": 29,
+    "mediana_usd": 1401.0,
+    "dudosa": false
+   },
+   "General Pacheco": {
+    "lat": -34.45543,
+    "lon": -58.63708,
+    "coords_propias": true,
+    "avisos": 24,
+    "mediana_usd": 697.0,
+    "dudosa": false
+   },
+   "General San Martín": {
+    "lat": -34.57183,
+    "lon": -58.53915,
+    "coords_propias": true,
+    "avisos": 24,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Villa Adelina": {
+    "lat": -34.51488,
+    "lon": -58.5472,
+    "coords_propias": true,
+    "avisos": 24,
+    "mediana_usd": 828.0,
+    "dudosa": false
+   },
+   "Carapachay": {
+    "lat": -34.52837,
+    "lon": -58.53571,
+    "coords_propias": true,
+    "avisos": 22,
+    "mediana_usd": 552.0,
+    "dudosa": false
+   },
+   "Boulogne Sur Mer": {
+    "lat": -34.50766,
+    "lon": -58.56753,
+    "coords_propias": true,
+    "avisos": 21,
+    "mediana_usd": 597.0,
+    "dudosa": false
+   },
+   "Barrio Los Castores": {
+    "lat": -34.40675,
+    "lon": -58.66035,
+    "coords_propias": true,
+    "avisos": 20,
+    "mediana_usd": 3351.0,
+    "dudosa": false
+   },
+   "Los Polvorines": {
+    "lat": -34.51567,
+    "lon": -58.708,
+    "coords_propias": true,
+    "avisos": 20,
+    "mediana_usd": 728.0,
+    "dudosa": false
+   },
+   "Malvinas Argentinas": {
+    "lat": -34.47175,
+    "lon": -58.69823,
+    "coords_propias": true,
+    "avisos": 19,
+    "mediana_usd": 2500.0,
+    "dudosa": false
+   },
+   "Belén de Escobar": {
+    "lat": -34.34823,
+    "lon": -58.79034,
+    "coords_propias": true,
+    "avisos": 17,
+    "mediana_usd": 366.0,
+    "dudosa": false
+   },
+   "Del Viso": {
+    "lat": -34.44285,
+    "lon": -58.80524,
+    "coords_propias": true,
+    "avisos": 15,
+    "mediana_usd": 564.0,
+    "dudosa": false
+   },
+   "Virreyes": {
+    "lat": -34.45152,
+    "lon": -58.56598,
+    "coords_propias": true,
+    "avisos": 13,
+    "mediana_usd": 515.0,
+    "dudosa": false
+   },
+   "Barrio El Golf": {
+    "lat": -34.40927,
+    "lon": -58.63374,
+    "coords_propias": true,
+    "avisos": 12,
+    "mediana_usd": 1322.0,
+    "dudosa": false
+   },
+   "El Encuentro": {
+    "lat": -34.42964,
+    "lon": -58.66779,
+    "coords_propias": true,
+    "avisos": 12,
+    "mediana_usd": 2559.0,
+    "dudosa": false
+   },
+   "Villa Martelli": {
+    "lat": -34.54584,
+    "lon": -58.50768,
+    "coords_propias": true,
+    "avisos": 12,
+    "mediana_usd": 619.0,
+    "dudosa": false
+   },
+   "Villa Libertad": {
+    "lat": -34.58611,
+    "lon": -58.55974,
+    "coords_propias": true,
+    "avisos": 11,
+    "mediana_usd": 303.0,
+    "dudosa": false
+   },
+   "Maschwitz": {
+    "lat": -34.38983,
+    "lon": -58.74437,
+    "coords_propias": true,
+    "avisos": 10,
+    "mediana_usd": 1226.0,
+    "dudosa": false
+   },
+   "Pacheco Golf Club": {
+    "lat": -34.47102,
+    "lon": -58.6091,
+    "coords_propias": true,
+    "avisos": 10,
+    "mediana_usd": 3869.0,
+    "dudosa": false
+   },
+   "Altamira": {
+    "lat": -34.40013,
+    "lon": -58.64347,
+    "coords_propias": true,
+    "avisos": 9,
+    "mediana_usd": 2407.0,
+    "dudosa": false
+   },
+   "BarrioPortezuelo": {
+    "lat": -34.40418,
+    "lon": -58.65232,
+    "coords_propias": true,
+    "avisos": 9,
+    "mediana_usd": 1152.0,
+    "dudosa": false
+   },
+   "Don Torcuato": {
+    "lat": -34.48646,
+    "lon": -58.62416,
+    "coords_propias": true,
+    "avisos": 9,
+    "mediana_usd": 1656.0,
+    "dudosa": false
+   },
+   "El Talar": {
+    "lat": -34.46779,
+    "lon": -58.64807,
+    "coords_propias": true,
+    "avisos": 9,
+    "mediana_usd": 1226.0,
+    "dudosa": false
+   },
+   "Jose Leon Suarez": {
+    "lat": -34.53416,
+    "lon": -58.57134,
+    "coords_propias": true,
+    "avisos": 9,
+    "mediana_usd": 515.0,
+    "dudosa": false
+   },
+   "Tortuguitas": {
+    "lat": -34.46867,
+    "lon": -58.75432,
+    "coords_propias": true,
+    "avisos": 9,
+    "mediana_usd": 849.0,
+    "dudosa": false
+   },
+   "Barrio La Alameda": {
+    "lat": -34.40949,
+    "lon": -58.66914,
+    "coords_propias": true,
+    "avisos": 8,
+    "mediana_usd": 1488.0,
+    "dudosa": false
+   },
+   "Munro": {
+    "lat": -34.52294,
+    "lon": -58.52526,
+    "coords_propias": true,
+    "avisos": 8,
+    "mediana_usd": 661.0,
+    "dudosa": false
+   },
+   "Villa de Mayo": {
+    "lat": -34.51487,
+    "lon": -58.66773,
+    "coords_propias": true,
+    "avisos": 8,
+    "mediana_usd": 418.0,
+    "dudosa": false
+   },
+   "Bs.As. G.B.A. Zona Norte": {
+    "lat": -34.46989,
+    "lon": -58.64829,
+    "coords_propias": false,
+    "avisos": 7,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Florida Oeste": {
+    "lat": -34.53852,
+    "lon": -58.50706,
+    "coords_propias": true,
+    "avisos": 6,
+    "mediana_usd": 533.0,
+    "dudosa": false
+   },
+   "Barrio San Isidro Labrador": {
+    "lat": -34.38293,
+    "lon": -58.68182,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 1950.0,
+    "dudosa": false
+   },
+   "Estancias del Pilar": {
+    "lat": -34.48121,
+    "lon": -58.99262,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 1516.0,
+    "dudosa": false
+   },
+   "Manuel Alberti": {
+    "lat": -34.45196,
+    "lon": -58.76236,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 1200.0,
+    "dudosa": false
+   },
+   "Mapuche Country Club": {
+    "lat": -34.44863,
+    "lon": -58.85421,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 2304.0,
+    "dudosa": false
+   },
+   "Mayling Club de Campo": {
+    "lat": -34.43806,
+    "lon": -58.87652,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 2133.0,
+    "dudosa": false
+   },
+   "Villa Lynch": {
+    "lat": -34.59157,
+    "lon": -58.53949,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 267.0,
+    "dudosa": false
+   },
+   "Garín": {
+    "lat": -34.41896,
+    "lon": -58.73172,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 790.0,
+    "dudosa": false
+   },
+   "Grand Bourg": {
+    "lat": -34.50302,
+    "lon": -58.72551,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 309.0,
+    "dudosa": false
+   },
+   "Ingeniero Pablo Nogués": {
+    "lat": -34.50171,
+    "lon": -58.68074,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 1778.0,
+    "dudosa": false
+   },
+   "La Lomada de Pilar": {
+    "lat": -34.43311,
+    "lon": -58.81877,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 2122.0,
+    "dudosa": false
+   },
+   "Santa-Catalina": {
+    "lat": -34.38453,
+    "lon": -58.70652,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 2742.0,
+    "dudosa": false
+   },
+   "Barrio Las Caletas": {
+    "lat": -34.39431,
+    "lon": -58.65044,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 944.0,
+    "dudosa": false
+   },
+   "Barrio Los Jazmines - Pilar del Este": {
+    "lat": -34.39214,
+    "lon": -58.86657,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 1577.0,
+    "dudosa": false
+   },
+   "Barrio Privado \"Ayres de Pilar\"": {
+    "lat": -34.43555,
+    "lon": -58.80127,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 3032.0,
+    "dudosa": false
+   },
+   "Billinghurst": {
+    "lat": -34.58024,
+    "lon": -58.57423,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 273.0,
+    "dudosa": false
+   },
+   "Delta": {
+    "lat": -34.46989,
+    "lon": -58.64829,
+    "coords_propias": false,
+    "avisos": 3,
+    "mediana_usd": 515.0,
+    "dudosa": false
+   },
+   "Highland Park Country Club": {
+    "lat": -34.42018,
+    "lon": -58.79514,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 1584.0,
+    "dudosa": false
+   },
+   "La Lonja": {
+    "lat": -34.44472,
+    "lon": -58.8539,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 670.0,
+    "dudosa": false
+   },
+   "Olivos Golf Club": {
+    "lat": -34.46473,
+    "lon": -58.69946,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 2376.0,
+    "dudosa": false
+   },
+   "Santa María de los Olivos": {
+    "lat": -34.47218,
+    "lon": -58.71377,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 1455.0,
+    "dudosa": false
+   },
+   "Barrio Cabos del Lago": {
+    "lat": -34.4162,
+    "lon": -58.66516,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 3473.0,
+    "dudosa": false
+   },
+   "Barrio Las Glorietas": {
+    "lat": -34.41577,
+    "lon": -58.66997,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 2945.0,
+    "dudosa": false
+   },
+   "Barrio Residencial Pacheco 2": {
+    "lat": -34.40173,
+    "lon": -58.64934,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 716.0,
+    "dudosa": false
+   },
+   "Barrio San Francisco": {
+    "lat": -34.40629,
+    "lon": -58.69136,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 2066.0,
+    "dudosa": false
+   },
+   "Barrio San Matías": {
+    "lat": -34.35779,
+    "lon": -58.75449,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1965.0,
+    "dudosa": false
+   },
+   "Barrio Santa Teresa": {
+    "lat": -34.42095,
+    "lon": -58.6796,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1155.0,
+    "dudosa": false
+   },
+   "Boca Ratón": {
+    "lat": -34.54619,
+    "lon": -58.85972,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 914.0,
+    "dudosa": false
+   },
+   "Fincas del Lago": {
+    "lat": -34.3654,
+    "lon": -58.76261,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1515.0,
+    "dudosa": false
+   },
+   "Golf Club Argentino": {
+    "lat": -34.48429,
+    "lon": -58.77643,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1753.0,
+    "dudosa": false
+   },
+   "La Peregrina": {
+    "lat": -34.46947,
+    "lon": -58.82183,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1280.0,
+    "dudosa": false
+   },
+   "Loma Verde": {
+    "lat": -34.33935,
+    "lon": -58.8484,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 791.0,
+    "dudosa": false
+   },
+   "Los Lagartos Country Club": {
+    "lat": -34.43042,
+    "lon": -58.82585,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1584.0,
+    "dudosa": false
+   },
+   "Marina Del Sol (Sun's Marine)": {
+    "lat": -34.44602,
+    "lon": -58.53869,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 5285.0,
+    "dudosa": false
+   },
+   "Marinas Golf Barrio Cerrado": {
+    "lat": -34.40474,
+    "lon": -58.62497,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1030.0,
+    "dudosa": false
+   },
+   "Pilar del Lago": {
+    "lat": -34.47024,
+    "lon": -58.88555,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1127.0,
+    "dudosa": false
+   },
+   "San Isidro Chico": {
+    "lat": -34.46521,
+    "lon": -58.50239,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 6250.0,
+    "dudosa": false
+   },
+   "Septiembre": {
+    "lat": -34.36823,
+    "lon": -58.78192,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1398.0,
+    "dudosa": false
+   },
+   "Talar del Lago 1": {
+    "lat": -34.43297,
+    "lon": -58.61383,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1859.0,
+    "dudosa": false
+   },
+   "Villa Bonich": {
+    "lat": -34.57902,
+    "lon": -58.55715,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "Villa Rosa": {
+    "lat": -34.42017,
+    "lon": -58.87223,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 365.0,
+    "dudosa": false
+   },
+   "Acacias Blancas": {
+    "lat": -34.46989,
+    "lon": -58.64829,
+    "coords_propias": false,
+    "avisos": 1,
+    "mediana_usd": 1097.0,
+    "dudosa": false
+   },
+   "Barbarita, Barrio Cerrado": {
+    "lat": -34.42601,
+    "lon": -58.62369,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1950.0,
+    "dudosa": false
+   },
+   "Barrancas de San Jose": {
+    "lat": -34.46989,
+    "lon": -58.64829,
+    "coords_propias": false,
+    "avisos": 1,
+    "mediana_usd": 1462.0,
+    "dudosa": false
+   },
+   "Barrio Cerrado": {
+    "lat": -34.44546,
+    "lon": -58.9165,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1031.0,
+    "dudosa": false
+   },
+   "Barrio Cerrado \"Los Condes\"": {
+    "lat": -34.45292,
+    "lon": -58.88482,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1097.0,
+    "dudosa": false
+   },
+   "Barrio Cerrado \"Petrel Village\"": {
+    "lat": -34.44988,
+    "lon": -58.92723,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 396.0,
+    "dudosa": false
+   },
+   "Barrio Cerrado \"Sausalito\"": {
+    "lat": -34.4711,
+    "lon": -58.8838,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1341.0,
+    "dudosa": false
+   },
+   "Barrio Cerrado \"SpringDale\"": {
+    "lat": -34.46908,
+    "lon": -58.85792,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 2122.0,
+    "dudosa": false
+   },
+   "Barrio Cerrado \"Villa Rosa\"": {
+    "lat": -34.41786,
+    "lon": -58.89275,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1001.0,
+    "dudosa": false
+   },
+   "Barrio Cerrado Los Abedules": {
+    "lat": -34.47226,
+    "lon": -58.70903,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1188.0,
+    "dudosa": false
+   },
+   "Barrio La Casualidad": {
+    "lat": -34.4575,
+    "lon": -58.8722,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1401.0,
+    "dudosa": false
+   },
+   "Barrio La Cuesta": {
+    "lat": -34.44327,
+    "lon": -58.97571,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 914.0,
+    "dudosa": false
+   },
+   "Barrio Lagos del Golf 1": {
+    "lat": -34.41282,
+    "lon": -58.63315,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 701.0,
+    "dudosa": false
+   },
+   "Barrio Los Lagos": {
+    "lat": -34.39859,
+    "lon": -58.66444,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1584.0,
+    "dudosa": false
+   },
+   "Barrio Los Sauces": {
+    "lat": -34.40541,
+    "lon": -58.66032,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 2742.0,
+    "dudosa": false
+   },
+   "Barrio Parque General San Martin": {
+    "lat": -34.56051,
+    "lon": -58.56581,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 2122.0,
+    "dudosa": false
+   },
+   "Barrio Privado La Campiña": {
+    "lat": -34.45728,
+    "lon": -58.88372,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 910.0,
+    "dudosa": false
+   },
+   "Barrio Privado Villa Olivos": {
+    "lat": -34.44259,
+    "lon": -58.72827,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1005.0,
+    "dudosa": false
+   },
+   "Barrio San Agustin": {
+    "lat": -34.3943,
+    "lon": -58.69675,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1523.0,
+    "dudosa": false
+   },
+   "Bermudas Country Club": {
+    "lat": -34.42498,
+    "lon": -58.78333,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1219.0,
+    "dudosa": false
+   },
+   "Boat Center Barrio Cerrado": {
+    "lat": -34.38964,
+    "lon": -58.64325,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 853.0,
+    "dudosa": false
+   },
+   "Campo Chico Country Club": {
+    "lat": -34.40476,
+    "lon": -58.8236,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1462.0,
+    "dudosa": false
+   },
+   "Carmel Country Club": {
+    "lat": -34.44011,
+    "lon": -58.9329,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1280.0,
+    "dudosa": false
+   },
+   "Club Newman": {
+    "lat": -34.4101,
+    "lon": -58.71501,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 3500.0,
+    "dudosa": false
+   },
+   "Country Club Santa Silvina": {
+    "lat": -34.44136,
+    "lon": -58.89959,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1523.0,
+    "dudosa": false
+   },
+   "Country San Jorge Village": {
+    "lat": -34.49079,
+    "lon": -58.67897,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 3000.0,
+    "dudosa": false
+   },
+   "El Talar de Pacheco": {
+    "lat": -34.462,
+    "lon": -58.62411,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 5500.0,
+    "dudosa": false
+   },
+   "Haras Santa Maria": {
+    "lat": -34.34008,
+    "lon": -58.85326,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1584.0,
+    "dudosa": false
+   },
+   "Haras del Pilar - Las Praderas 1 y 2": {
+    "lat": -34.41155,
+    "lon": -58.84325,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 2011.0,
+    "dudosa": false
+   },
+   "Ingeniero Adolfo Sourdeaux": {
+    "lat": -34.50364,
+    "lon": -58.66724,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "La Comarca": {
+    "lat": -34.43142,
+    "lon": -58.6584,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 3961.0,
+    "dudosa": false
+   },
+   "Laguna del Sol": {
+    "lat": -34.4647,
+    "lon": -58.61213,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 2559.0,
+    "dudosa": false
+   },
+   "Lomas de Benavidez": {
+    "lat": -34.41781,
+    "lon": -58.70883,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1395.0,
+    "dudosa": false
+   },
+   "Los Angeles Village": {
+    "lat": -34.3514,
+    "lon": -58.74404,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1031.0,
+    "dudosa": false
+   },
+   "Los Sauces Country Club": {
+    "lat": -34.42655,
+    "lon": -58.82231,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1219.0,
+    "dudosa": false
+   },
+   "Los Troncos Country Club": {
+    "lat": -34.46625,
+    "lon": -58.82816,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 914.0,
+    "dudosa": false
+   },
+   "Manzanares": {
+    "lat": -34.44543,
+    "lon": -58.97512,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 579.0,
+    "dudosa": false
+   },
+   "Martindale Country Club": {
+    "lat": -34.47416,
+    "lon": -58.87812,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 3656.0,
+    "dudosa": false
+   },
+   "Palmers Cottage": {
+    "lat": -34.38587,
+    "lon": -58.76626,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 2000.0,
+    "dudosa": false
+   },
+   "Pilar Golf Country Club": {
+    "lat": -34.43823,
+    "lon": -58.97685,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 2925.0,
+    "dudosa": false
+   },
+   "San Andres": {
+    "lat": -34.56736,
+    "lon": -58.54985,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 182.0,
+    "dudosa": false
+   },
+   "San Juan": {
+    "lat": -34.36735,
+    "lon": -58.66967,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 3351.0,
+    "dudosa": false
+   },
+   "San Lucas Village": {
+    "lat": -34.40028,
+    "lon": -58.74259,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1341.0,
+    "dudosa": false
+   },
+   "Santa Isabel": {
+    "lat": -34.3689,
+    "lon": -58.76699,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 914.0,
+    "dudosa": false
+   },
+   "Villa General Las Heras": {
+    "lat": -34.46989,
+    "lon": -58.64829,
+    "coords_propias": false,
+    "avisos": 1,
+    "mediana_usd": 243.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Bs.As. G.B.A. Zona Oeste": {
+  "lat": -34.64822,
+  "lon": -58.586,
+  "avisos": 1191,
+  "localidades": {
+   "Ramos Mejía": {
+    "lat": -34.64324,
+    "lon": -58.56297,
+    "coords_propias": true,
+    "avisos": 160,
+    "mediana_usd": 424.0,
+    "dudosa": false
+   },
+   "San Justo": {
+    "lat": -34.68026,
+    "lon": -58.56265,
+    "coords_propias": true,
+    "avisos": 111,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Morón": {
+    "lat": -34.65445,
+    "lon": -58.61861,
+    "coords_propias": true,
+    "avisos": 86,
+    "mediana_usd": 303.0,
+    "dudosa": false
+   },
+   "Caseros": {
+    "lat": -34.60674,
+    "lon": -58.56406,
+    "coords_propias": true,
+    "avisos": 83,
+    "mediana_usd": 335.0,
+    "dudosa": false
+   },
+   "Ituzaingó": {
+    "lat": -34.64651,
+    "lon": -58.6754,
+    "coords_propias": true,
+    "avisos": 79,
+    "mediana_usd": 394.0,
+    "dudosa": false
+   },
+   "Villa Luzuriaga": {
+    "lat": -34.66176,
+    "lon": -58.58363,
+    "coords_propias": true,
+    "avisos": 58,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "La Matanza": {
+    "lat": -34.68363,
+    "lon": -58.50886,
+    "coords_propias": true,
+    "avisos": 53,
+    "mediana_usd": 340.0,
+    "dudosa": false
+   },
+   "Hurlingham": {
+    "lat": -34.59082,
+    "lon": -58.64099,
+    "coords_propias": true,
+    "avisos": 43,
+    "mediana_usd": 394.0,
+    "dudosa": false
+   },
+   "Haedo": {
+    "lat": -34.64552,
+    "lon": -58.59196,
+    "coords_propias": true,
+    "avisos": 42,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Lomas del Mirador": {
+    "lat": -34.66636,
+    "lon": -58.53033,
+    "coords_propias": true,
+    "avisos": 41,
+    "mediana_usd": 396.0,
+    "dudosa": false
+   },
+   "Villa Bosch": {
+    "lat": -34.58193,
+    "lon": -58.58209,
+    "coords_propias": true,
+    "avisos": 37,
+    "mediana_usd": 291.0,
+    "dudosa": false
+   },
+   "Moreno": {
+    "lat": -34.64325,
+    "lon": -58.79184,
+    "coords_propias": true,
+    "avisos": 32,
+    "mediana_usd": 521.0,
+    "dudosa": false
+   },
+   "Bs.As. G.B.A. Zona Oeste": {
+    "lat": -34.64822,
+    "lon": -58.586,
+    "coords_propias": false,
+    "avisos": 31,
+    "mediana_usd": 303.0,
+    "dudosa": false
+   },
+   "Castelar": {
+    "lat": -34.65096,
+    "lon": -58.64085,
+    "coords_propias": true,
+    "avisos": 23,
+    "mediana_usd": 403.0,
+    "dudosa": false
+   },
+   "Marcos Paz": {
+    "lat": -34.78562,
+    "lon": -58.84268,
+    "coords_propias": true,
+    "avisos": 20,
+    "mediana_usd": 314.0,
+    "dudosa": false
+   },
+   "Santos Lugares": {
+    "lat": -34.59869,
+    "lon": -58.54425,
+    "coords_propias": true,
+    "avisos": 18,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "Rafael Castillo": {
+    "lat": -34.70024,
+    "lon": -58.61479,
+    "coords_propias": true,
+    "avisos": 17,
+    "mediana_usd": 303.0,
+    "dudosa": false
+   },
+   "Villa Sarmiento": {
+    "lat": -34.63622,
+    "lon": -58.57286,
+    "coords_propias": true,
+    "avisos": 17,
+    "mediana_usd": 396.0,
+    "dudosa": false
+   },
+   "General Rodríguez": {
+    "lat": -34.6049,
+    "lon": -58.9497,
+    "coords_propias": true,
+    "avisos": 13,
+    "mediana_usd": 546.0,
+    "dudosa": false
+   },
+   "Tres de Febrero": {
+    "lat": -34.58826,
+    "lon": -58.5836,
+    "coords_propias": true,
+    "avisos": 13,
+    "mediana_usd": 303.0,
+    "dudosa": false
+   },
+   "Villa Tesei": {
+    "lat": -34.61804,
+    "lon": -58.63776,
+    "coords_propias": true,
+    "avisos": 13,
+    "mediana_usd": 303.0,
+    "dudosa": false
+   },
+   "Ciudadela": {
+    "lat": -34.6399,
+    "lon": -58.53964,
+    "coords_propias": true,
+    "avisos": 12,
+    "mediana_usd": 309.0,
+    "dudosa": false
+   },
+   "San Antonio De Padua": {
+    "lat": -34.67012,
+    "lon": -58.69877,
+    "coords_propias": true,
+    "avisos": 12,
+    "mediana_usd": 413.0,
+    "dudosa": false
+   },
+   "Francisco Alvarez": {
+    "lat": -34.63329,
+    "lon": -58.85961,
+    "coords_propias": true,
+    "avisos": 11,
+    "mediana_usd": 273.0,
+    "dudosa": false
+   },
+   "Merlo": {
+    "lat": -34.6722,
+    "lon": -58.72639,
+    "coords_propias": true,
+    "avisos": 11,
+    "mediana_usd": 335.0,
+    "dudosa": false
+   },
+   "Aldo Bonzi": {
+    "lat": -34.70966,
+    "lon": -58.52232,
+    "coords_propias": true,
+    "avisos": 10,
+    "mediana_usd": 461.0,
+    "dudosa": false
+   },
+   "El Palomar": {
+    "lat": -34.6151,
+    "lon": -58.58977,
+    "coords_propias": true,
+    "avisos": 10,
+    "mediana_usd": 409.0,
+    "dudosa": false
+   },
+   "Isidro Casanova": {
+    "lat": -34.68704,
+    "lon": -58.58945,
+    "coords_propias": true,
+    "avisos": 10,
+    "mediana_usd": 321.0,
+    "dudosa": false
+   },
+   "La Tablada": {
+    "lat": -34.67652,
+    "lon": -58.53367,
+    "coords_propias": true,
+    "avisos": 10,
+    "mediana_usd": 288.0,
+    "dudosa": false
+   },
+   "Martín Coronado": {
+    "lat": -34.58728,
+    "lon": -58.58619,
+    "coords_propias": true,
+    "avisos": 10,
+    "mediana_usd": 395.0,
+    "dudosa": false
+   },
+   "Paso del Rey": {
+    "lat": -34.65758,
+    "lon": -58.76972,
+    "coords_propias": true,
+    "avisos": 10,
+    "mediana_usd": 243.0,
+    "dudosa": false
+   },
+   "Virrey del Pino": {
+    "lat": -34.85438,
+    "lon": -58.65482,
+    "coords_propias": true,
+    "avisos": 10,
+    "mediana_usd": 182.0,
+    "dudosa": false
+   },
+   "Ciudad Jardín Lomas del Palomar": {
+    "lat": -34.6005,
+    "lon": -58.59144,
+    "coords_propias": true,
+    "avisos": 9,
+    "mediana_usd": 346.0,
+    "dudosa": false
+   },
+   "Sáenz Peña": {
+    "lat": -34.60209,
+    "lon": -58.53442,
+    "coords_propias": true,
+    "avisos": 9,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Loma Hermosa": {
+    "lat": -34.56723,
+    "lon": -58.60162,
+    "coords_propias": true,
+    "avisos": 8,
+    "mediana_usd": 316.0,
+    "dudosa": false
+   },
+   "Villa Celina": {
+    "lat": -34.69477,
+    "lon": -58.47796,
+    "coords_propias": true,
+    "avisos": 7,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Villa Madero": {
+    "lat": -34.6862,
+    "lon": -58.50249,
+    "coords_propias": true,
+    "avisos": 7,
+    "mediana_usd": 335.0,
+    "dudosa": false
+   },
+   "Libertad": {
+    "lat": -34.69627,
+    "lon": -58.6792,
+    "coords_propias": true,
+    "avisos": 6,
+    "mediana_usd": 243.0,
+    "dudosa": false
+   },
+   "Parque Leloir": {
+    "lat": -34.61889,
+    "lon": -58.68931,
+    "coords_propias": true,
+    "avisos": 6,
+    "mediana_usd": 1819.0,
+    "dudosa": false
+   },
+   "Villa Ariza": {
+    "lat": -34.64514,
+    "lon": -58.66445,
+    "coords_propias": true,
+    "avisos": 6,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "El Nacional Club de Campo": {
+    "lat": -34.64815,
+    "lon": -58.96691,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 1103.0,
+    "dudosa": false
+   },
+   "Tapiales": {
+    "lat": -34.69668,
+    "lon": -58.5118,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 608.0,
+    "dudosa": false
+   },
+   "Pablo Podestá": {
+    "lat": -34.57167,
+    "lon": -58.61965,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "Villa Raffo": {
+    "lat": -34.60483,
+    "lon": -58.53084,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 303.0,
+    "dudosa": false
+   },
+   "Country Banco Provincia": {
+    "lat": -34.59979,
+    "lon": -58.85684,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1577.0,
+    "dudosa": false
+   },
+   "Barrio cerrado Santa Ana": {
+    "lat": -34.57735,
+    "lon": -58.86745,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1401.0,
+    "dudosa": false
+   },
+   "Campos de Álvarez": {
+    "lat": -34.64822,
+    "lon": -58.586,
+    "coords_propias": false,
+    "avisos": 1,
+    "mediana_usd": 2729.0,
+    "dudosa": false
+   },
+   "Ciudad Evita": {
+    "lat": -34.73411,
+    "lon": -58.53406,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "El Casco de Leloir": {
+    "lat": -34.64822,
+    "lon": -58.586,
+    "coords_propias": false,
+    "avisos": 1,
+    "mediana_usd": 2122.0,
+    "dudosa": false
+   },
+   "González Catán": {
+    "lat": -34.7633,
+    "lon": -58.64454,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 188.0,
+    "dudosa": false
+   },
+   "Gregorio de Laferrere": {
+    "lat": -34.74892,
+    "lon": -58.58349,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 2742.0,
+    "dudosa": false
+   },
+   "José Ingenieros": {
+    "lat": -34.61979,
+    "lon": -58.53139,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1219.0,
+    "dudosa": false
+   },
+   "La Reja": {
+    "lat": -34.64444,
+    "lon": -58.83461,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 546.0,
+    "dudosa": false
+   },
+   "Santos Tesei": {
+    "lat": -34.61643,
+    "lon": -58.62788,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 667.0,
+    "dudosa": false
+   },
+   "St. Patrick Country": {
+    "lat": -34.59947,
+    "lon": -58.87545,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1334.0,
+    "dudosa": false
+   },
+   "Villa Udaondo": {
+    "lat": -34.62984,
+    "lon": -58.66573,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 394.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Bs.As. G.B.A. Zona Sur": {
+  "lat": -34.80101,
+  "lon": -58.28992,
+  "avisos": 1018,
+  "localidades": {
+   "La Plata": {
+    "lat": -34.91787,
+    "lon": -57.95357,
+    "coords_propias": true,
+    "avisos": 293,
+    "mediana_usd": 460.0,
+    "dudosa": false
+   },
+   "Quilmes": {
+    "lat": -34.72208,
+    "lon": -58.26094,
+    "coords_propias": true,
+    "avisos": 95,
+    "mediana_usd": 546.0,
+    "dudosa": false
+   },
+   "Lanús": {
+    "lat": -34.70771,
+    "lon": -58.38867,
+    "coords_propias": true,
+    "avisos": 86,
+    "mediana_usd": 456.0,
+    "dudosa": false
+   },
+   "Lomas de Zamora": {
+    "lat": -34.76029,
+    "lon": -58.40449,
+    "coords_propias": true,
+    "avisos": 72,
+    "mediana_usd": 418.0,
+    "dudosa": false
+   },
+   "Banfield": {
+    "lat": -34.74438,
+    "lon": -58.39387,
+    "coords_propias": true,
+    "avisos": 44,
+    "mediana_usd": 395.0,
+    "dudosa": false
+   },
+   "Lanús Oeste": {
+    "lat": -34.69839,
+    "lon": -58.3993,
+    "coords_propias": true,
+    "avisos": 32,
+    "mediana_usd": 426.0,
+    "dudosa": false
+   },
+   "Adrogué": {
+    "lat": -34.79903,
+    "lon": -58.39132,
+    "coords_propias": true,
+    "avisos": 29,
+    "mediana_usd": 485.0,
+    "dudosa": false
+   },
+   "Lanús Este": {
+    "lat": -34.70934,
+    "lon": -58.38546,
+    "coords_propias": true,
+    "avisos": 28,
+    "mediana_usd": 434.0,
+    "dudosa": false
+   },
+   "Berazategui": {
+    "lat": -34.79468,
+    "lon": -58.18044,
+    "coords_propias": true,
+    "avisos": 24,
+    "mediana_usd": 1280.0,
+    "dudosa": false
+   },
+   "City Bell": {
+    "lat": -34.86942,
+    "lon": -58.04584,
+    "coords_propias": true,
+    "avisos": 21,
+    "mediana_usd": 1213.0,
+    "dudosa": false
+   },
+   "Canning": {
+    "lat": -34.86932,
+    "lon": -58.50358,
+    "coords_propias": true,
+    "avisos": 19,
+    "mediana_usd": 910.0,
+    "dudosa": false
+   },
+   "Manuel B Gonnet": {
+    "lat": -34.88825,
+    "lon": -58.02092,
+    "coords_propias": true,
+    "avisos": 18,
+    "mediana_usd": 849.0,
+    "dudosa": false
+   },
+   "Burzaco": {
+    "lat": -34.82015,
+    "lon": -58.3909,
+    "coords_propias": true,
+    "avisos": 16,
+    "mediana_usd": 318.0,
+    "dudosa": false
+   },
+   "Monte Grande": {
+    "lat": -34.81752,
+    "lon": -58.46985,
+    "coords_propias": true,
+    "avisos": 15,
+    "mediana_usd": 606.0,
+    "dudosa": false
+   },
+   "Avellaneda": {
+    "lat": -34.66374,
+    "lon": -58.36707,
+    "coords_propias": true,
+    "avisos": 14,
+    "mediana_usd": 403.0,
+    "dudosa": false
+   },
+   "Florencio Varela": {
+    "lat": -34.80809,
+    "lon": -58.27717,
+    "coords_propias": true,
+    "avisos": 13,
+    "mediana_usd": 503.0,
+    "dudosa": false
+   },
+   "Glew": {
+    "lat": -34.88857,
+    "lon": -58.37884,
+    "coords_propias": true,
+    "avisos": 13,
+    "mediana_usd": 243.0,
+    "dudosa": false
+   },
+   "Wilde": {
+    "lat": -34.70153,
+    "lon": -58.31559,
+    "coords_propias": true,
+    "avisos": 13,
+    "mediana_usd": 455.0,
+    "dudosa": false
+   },
+   "Temperley": {
+    "lat": -34.77456,
+    "lon": -58.39569,
+    "coords_propias": true,
+    "avisos": 12,
+    "mediana_usd": 394.0,
+    "dudosa": false
+   },
+   "Valentín Alsina": {
+    "lat": -34.67442,
+    "lon": -58.40495,
+    "coords_propias": true,
+    "avisos": 11,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Remedios de Escalada": {
+    "lat": -34.72892,
+    "lon": -58.39875,
+    "coords_propias": true,
+    "avisos": 10,
+    "mediana_usd": 358.0,
+    "dudosa": false
+   },
+   "Presidente Perón": {
+    "lat": -34.91311,
+    "lon": -58.38466,
+    "coords_propias": true,
+    "avisos": 9,
+    "mediana_usd": 1100.0,
+    "dudosa": false
+   },
+   "Ezeiza": {
+    "lat": -34.85296,
+    "lon": -58.50651,
+    "coords_propias": true,
+    "avisos": 8,
+    "mediana_usd": 788.0,
+    "dudosa": false
+   },
+   "GreenVille Polo & Resort": {
+    "lat": -34.80282,
+    "lon": -58.15604,
+    "coords_propias": true,
+    "avisos": 8,
+    "mediana_usd": 716.0,
+    "dudosa": false
+   },
+   "Villa Elisa": {
+    "lat": -34.85273,
+    "lon": -58.08294,
+    "coords_propias": true,
+    "avisos": 7,
+    "mediana_usd": 303.0,
+    "dudosa": false
+   },
+   "Altos de Hudson II": {
+    "lat": -34.80256,
+    "lon": -58.16865,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 457.0,
+    "dudosa": false
+   },
+   "Fincas de Iraola II": {
+    "lat": -34.82102,
+    "lon": -58.18244,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 731.0,
+    "dudosa": false
+   },
+   "Guernica": {
+    "lat": -34.9277,
+    "lon": -58.38333,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 305.0,
+    "dudosa": false
+   },
+   "Llavallol": {
+    "lat": -34.80526,
+    "lon": -58.42448,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 305.0,
+    "dudosa": false
+   },
+   "Rafael Calzada": {
+    "lat": -34.8028,
+    "lon": -58.36662,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 224.0,
+    "dudosa": false
+   },
+   "Bernal": {
+    "lat": -34.71711,
+    "lon": -58.30146,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 503.0,
+    "dudosa": false
+   },
+   "Cañuelas": {
+    "lat": -35.05854,
+    "lon": -58.75983,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 356.0,
+    "dudosa": false
+   },
+   "Don Bosco": {
+    "lat": -34.70962,
+    "lon": -58.28183,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 456.0,
+    "dudosa": false
+   },
+   "Esteban Echeverría": {
+    "lat": -34.8607,
+    "lon": -58.4964,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 1880.0,
+    "dudosa": false
+   },
+   "Ezpeleta": {
+    "lat": -34.75168,
+    "lon": -58.24165,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 410.0,
+    "dudosa": false
+   },
+   "Longchamps": {
+    "lat": -34.867,
+    "lon": -58.39253,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 1965.0,
+    "dudosa": false
+   },
+   "Ranelagh": {
+    "lat": -34.79433,
+    "lon": -58.20978,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 485.0,
+    "dudosa": false
+   },
+   "Abril Club de Campo": {
+    "lat": -34.80292,
+    "lon": -58.16319,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 2681.0,
+    "dudosa": false
+   },
+   "Almirante Brown": {
+    "lat": -34.79734,
+    "lon": -58.39123,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 853.0,
+    "dudosa": false
+   },
+   "Claypole": {
+    "lat": -34.80205,
+    "lon": -58.33929,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 273.0,
+    "dudosa": false
+   },
+   "Country Nuevo Quilmes": {
+    "lat": -34.69255,
+    "lon": -58.28874,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 914.0,
+    "dudosa": false
+   },
+   "Gerli": {
+    "lat": -34.68612,
+    "lon": -58.37805,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 728.0,
+    "dudosa": false
+   },
+   "Jose Marmol": {
+    "lat": -34.78176,
+    "lon": -58.36048,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 424.0,
+    "dudosa": false
+   },
+   "San Vicente": {
+    "lat": -34.97248,
+    "lon": -58.42777,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 576.0,
+    "dudosa": false
+   },
+   "Country Saint Thomas": {
+    "lat": -34.88834,
+    "lon": -58.50277,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 2889.0,
+    "dudosa": false
+   },
+   "Echeverría del Lago": {
+    "lat": -34.88536,
+    "lon": -58.49317,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1186.0,
+    "dudosa": false
+   },
+   "Fincas de San Vicente": {
+    "lat": -35.03061,
+    "lon": -58.44779,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1667.0,
+    "dudosa": false
+   },
+   "Monte Chingolo": {
+    "lat": -34.72899,
+    "lon": -58.36259,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 837.0,
+    "dudosa": false
+   },
+   "San Francisco Solano": {
+    "lat": -34.77757,
+    "lon": -58.30641,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 292.0,
+    "dudosa": false
+   },
+   "Sarandi": {
+    "lat": -34.67425,
+    "lon": -58.34309,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1204.0,
+    "dudosa": false
+   },
+   "Tolosa": {
+    "lat": -34.88538,
+    "lon": -57.9848,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 32924.0,
+    "dudosa": false
+   },
+   "Tristán Suárez": {
+    "lat": -34.89481,
+    "lon": -58.56413,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 227.0,
+    "dudosa": false
+   },
+   "Villa España": {
+    "lat": -34.78048,
+    "lon": -58.20287,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 382.0,
+    "dudosa": false
+   },
+   "Barrio Cerrado Los Troncos": {
+    "lat": -34.74671,
+    "lon": -58.24045,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 315.0,
+    "dudosa": false
+   },
+   "Barrio Melazzi": {
+    "lat": -34.83992,
+    "lon": -58.58484,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1819.0,
+    "dudosa": false
+   },
+   "Bs.As. G.B.A. Zona Sur": {
+    "lat": -34.80101,
+    "lon": -58.28992,
+    "coords_propias": false,
+    "avisos": 1,
+    "mediana_usd": 355.0,
+    "dudosa": false
+   },
+   "Complejo de Barrios Privados La Magdalena": {
+    "lat": -34.91939,
+    "lon": -58.47967,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 788.0,
+    "dudosa": false
+   },
+   "Crucecita": {
+    "lat": -34.68055,
+    "lon": -58.34539,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 305.0,
+    "dudosa": false
+   },
+   "Fincas de Iraola": {
+    "lat": -34.82186,
+    "lon": -58.18099,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 2194.0,
+    "dudosa": false
+   },
+   "Ingeniero Juan Allan": {
+    "lat": -34.87349,
+    "lon": -58.18401,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 273.0,
+    "dudosa": false
+   },
+   "La horqueta de Echeverría": {
+    "lat": -34.89764,
+    "lon": -58.48417,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1395.0,
+    "dudosa": false
+   },
+   "Los Hornos": {
+    "lat": -34.94938,
+    "lon": -57.9593,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 243.0,
+    "dudosa": false
+   },
+   "Luis Guillón": {
+    "lat": -34.81562,
+    "lon": -58.44594,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 485.0,
+    "dudosa": false
+   },
+   "Malvinas Argentinas": {
+    "lat": -34.82061,
+    "lon": -58.42561,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 3300.0,
+    "dudosa": false
+   },
+   "Ministro Rivadavia": {
+    "lat": -34.84237,
+    "lon": -58.35195,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 305.0,
+    "dudosa": false
+   },
+   "Miralagos": {
+    "lat": -35.10052,
+    "lon": -58.07999,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1158.0,
+    "dudosa": false
+   },
+   "Piñeiro": {
+    "lat": -34.67587,
+    "lon": -58.38926,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 387.0,
+    "dudosa": false
+   },
+   "Villa Elvira": {
+    "lat": -34.94882,
+    "lon": -57.90494,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 451.0,
+    "dudosa": false
+   },
+   "Villa La Florida": {
+    "lat": -34.77133,
+    "lon": -58.29724,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Buenos Aires Costa Atlántica": {
+  "lat": -38.0043,
+  "lon": -57.54631,
+  "avisos": 918,
+  "localidades": {
+   "Mar del Plata": {
+    "lat": -38.00755,
+    "lon": -57.54771,
+    "coords_propias": true,
+    "avisos": 715,
+    "mediana_usd": 487.0,
+    "dudosa": false
+   },
+   "Pinamar": {
+    "lat": -37.11176,
+    "lon": -56.86119,
+    "coords_propias": true,
+    "avisos": 90,
+    "mediana_usd": 823.0,
+    "dudosa": false
+   },
+   "Villa Gesell": {
+    "lat": -37.28521,
+    "lon": -56.99181,
+    "coords_propias": true,
+    "avisos": 21,
+    "mediana_usd": 183.0,
+    "dudosa": false
+   },
+   "Centro": {
+    "lat": -38.00067,
+    "lon": -57.54658,
+    "coords_propias": true,
+    "avisos": 16,
+    "mediana_usd": 485.0,
+    "dudosa": false
+   },
+   "Costa Esmeralda": {
+    "lat": -37.01694,
+    "lon": -56.79358,
+    "coords_propias": true,
+    "avisos": 11,
+    "mediana_usd": 238.0,
+    "dudosa": false
+   },
+   "La Perla": {
+    "lat": -37.98958,
+    "lon": -57.54699,
+    "coords_propias": true,
+    "avisos": 7,
+    "mediana_usd": 658.0,
+    "dudosa": false
+   },
+   "Necochea": {
+    "lat": -38.5576,
+    "lon": -58.74775,
+    "coords_propias": true,
+    "avisos": 7,
+    "mediana_usd": 576.0,
+    "dudosa": false
+   },
+   "San Bernardo": {
+    "lat": -36.68288,
+    "lon": -56.68911,
+    "coords_propias": true,
+    "avisos": 6,
+    "mediana_usd": 356.0,
+    "dudosa": false
+   },
+   "Playa Grande": {
+    "lat": -38.02817,
+    "lon": -57.53525,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 1455.0,
+    "dudosa": false
+   },
+   "Buenos Aires Costa Atlántica": {
+    "lat": -38.0043,
+    "lon": -57.54631,
+    "coords_propias": false,
+    "avisos": 3,
+    "mediana_usd": 285.0,
+    "dudosa": false
+   },
+   "Plaza Colón": {
+    "lat": -38.00477,
+    "lon": -57.54421,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 412.0,
+    "dudosa": false
+   },
+   "Plaza Mitre": {
+    "lat": -38.00305,
+    "lon": -57.5511,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 849.0,
+    "dudosa": false
+   },
+   "San Juan": {
+    "lat": -37.99487,
+    "lon": -57.56645,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 455.0,
+    "dudosa": false
+   },
+   "Costa Azul": {
+    "lat": -36.6697,
+    "lon": -56.68046,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 819.0,
+    "dudosa": false
+   },
+   "Los Troncos": {
+    "lat": -38.0171,
+    "lon": -57.54352,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1334.0,
+    "dudosa": false
+   },
+   "Mar de Ajó": {
+    "lat": -36.71265,
+    "lon": -56.67947,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 288.0,
+    "dudosa": false
+   },
+   "Punta Mogotes": {
+    "lat": -38.06983,
+    "lon": -57.54919,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 429.0,
+    "dudosa": false
+   },
+   "Stella Maris": {
+    "lat": -38.01157,
+    "lon": -57.53489,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1334.0,
+    "dudosa": false
+   },
+   "Valeria del Mar": {
+    "lat": -37.14447,
+    "lon": -56.87769,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 594.0,
+    "dudosa": false
+   },
+   "Barrio La Perla Norte": {
+    "lat": -37.96929,
+    "lon": -57.54265,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1213.0,
+    "dudosa": false
+   },
+   "Bosque Alegre": {
+    "lat": -37.97265,
+    "lon": -57.63248,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 424.0,
+    "dudosa": false
+   },
+   "Claromecó": {
+    "lat": -38.85507,
+    "lon": -60.07438,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 305.0,
+    "dudosa": false
+   },
+   "Constitución": {
+    "lat": -37.96358,
+    "lon": -57.55712,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 3032.0,
+    "dudosa": false
+   },
+   "Güemes": {
+    "lat": -38.0043,
+    "lon": -57.54631,
+    "coords_propias": false,
+    "avisos": 1,
+    "mediana_usd": 2729.0,
+    "dudosa": false
+   },
+   "La Lucila del Mar": {
+    "lat": -38.0043,
+    "lon": -57.54631,
+    "coords_propias": false,
+    "avisos": 1,
+    "mediana_usd": 485.0,
+    "dudosa": false
+   },
+   "Macrocentro": {
+    "lat": -38.00437,
+    "lon": -57.55792,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 970.0,
+    "dudosa": false
+   },
+   "Mar de Cobo": {
+    "lat": -37.76845,
+    "lon": -57.44984,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "Mar de las Pampas": {
+    "lat": -37.32705,
+    "lon": -57.02381,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 316.0,
+    "dudosa": false
+   },
+   "Mar del Tuyú": {
+    "lat": -36.57622,
+    "lon": -56.68869,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 243.0,
+    "dudosa": false
+   },
+   "Miramar": {
+    "lat": -38.26822,
+    "lon": -57.83912,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 303.0,
+    "dudosa": false
+   },
+   "Playa Chica": {
+    "lat": -38.02126,
+    "lon": -57.5286,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1273.0,
+    "dudosa": false
+   },
+   "Punta Alta": {
+    "lat": -38.8765,
+    "lon": -62.0788,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 250.0,
+    "dudosa": false
+   },
+   "San Clemente del Tuyú": {
+    "lat": -38.0043,
+    "lon": -57.54631,
+    "coords_propias": false,
+    "avisos": 1,
+    "mediana_usd": 73.0,
+    "dudosa": false
+   },
+   "Santa Clara del Mar": {
+    "lat": -37.83454,
+    "lon": -57.5115,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 232.0,
+    "dudosa": false
+   },
+   "Terminal Vieja": {
+    "lat": -38.0043,
+    "lon": -57.54631,
+    "coords_propias": false,
+    "avisos": 1,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Buenos Aires Interior": {
+  "lat": -38.4013,
+  "lon": -62.21186,
+  "avisos": 585,
+  "localidades": {
+   "Roosevelt": {
+    "lat": -38.4013,
+    "lon": -62.21186,
+    "coords_propias": false,
+    "avisos": 280,
+    "mediana_usd": 3800.0,
+    "dudosa": true
+   },
+   "Bahía Blanca": {
+    "lat": -38.71436,
+    "lon": -62.26781,
+    "coords_propias": true,
+    "avisos": 122,
+    "mediana_usd": 384.0,
+    "dudosa": false
+   },
+   "Luján": {
+    "lat": -34.56842,
+    "lon": -59.10567,
+    "coords_propias": true,
+    "avisos": 28,
+    "mediana_usd": 394.0,
+    "dudosa": false
+   },
+   "Villanueva": {
+    "lat": -38.4013,
+    "lon": -62.21186,
+    "coords_propias": false,
+    "avisos": 17,
+    "mediana_usd": 2304.0,
+    "dudosa": false
+   },
+   "Tandil": {
+    "lat": -37.32556,
+    "lon": -59.13918,
+    "coords_propias": true,
+    "avisos": 16,
+    "mediana_usd": 396.0,
+    "dudosa": false
+   },
+   "Buenos Aires Interior": {
+    "lat": -38.4161,
+    "lon": -63.61667,
+    "coords_propias": true,
+    "avisos": 12,
+    "mediana_usd": 424.0,
+    "dudosa": false
+   },
+   "Coronel Suárez": {
+    "lat": -37.45677,
+    "lon": -61.93477,
+    "coords_propias": true,
+    "avisos": 12,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Tres Arroyos": {
+    "lat": -38.3766,
+    "lon": -60.27518,
+    "coords_propias": true,
+    "avisos": 10,
+    "mediana_usd": 396.0,
+    "dudosa": false
+   },
+   "Ensenada": {
+    "lat": -34.91694,
+    "lon": -57.93769,
+    "coords_propias": true,
+    "avisos": 9,
+    "mediana_usd": 396.0,
+    "dudosa": false
+   },
+   "Chascomús": {
+    "lat": -35.57017,
+    "lon": -58.01274,
+    "coords_propias": true,
+    "avisos": 8,
+    "mediana_usd": 424.0,
+    "dudosa": false
+   },
+   "Lobos": {
+    "lat": -35.18465,
+    "lon": -59.09662,
+    "coords_propias": true,
+    "avisos": 8,
+    "mediana_usd": 324.0,
+    "dudosa": false
+   },
+   "Colón": {
+    "lat": -38.4013,
+    "lon": -62.21186,
+    "coords_propias": false,
+    "avisos": 7,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "Sierra de los Padres": {
+    "lat": -37.93934,
+    "lon": -57.7719,
+    "coords_propias": true,
+    "avisos": 7,
+    "mediana_usd": 762.0,
+    "dudosa": false
+   },
+   "Campana": {
+    "lat": -34.17423,
+    "lon": -58.95918,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "Berisso": {
+    "lat": -34.87551,
+    "lon": -57.8798,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 536.0,
+    "dudosa": false
+   },
+   "Zárate": {
+    "lat": -34.10122,
+    "lon": -59.02134,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 1226.0,
+    "dudosa": false
+   },
+   "Balcarce": {
+    "lat": -37.85711,
+    "lon": -58.26876,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 335.0,
+    "dudosa": false
+   },
+   "Olavarría": {
+    "lat": -36.89315,
+    "lon": -60.31838,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 467.0,
+    "dudosa": false
+   },
+   "San Antonio de Areco": {
+    "lat": -34.24273,
+    "lon": -59.47763,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Trenque Lauquen": {
+    "lat": -35.97858,
+    "lon": -62.73971,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 261.0,
+    "dudosa": false
+   },
+   "Coronel Brandsen": {
+    "lat": -35.11556,
+    "lon": -58.0957,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1493.0,
+    "dudosa": false
+   },
+   "General Pueyrredón": {
+    "lat": -37.96119,
+    "lon": -57.65067,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 607.0,
+    "dudosa": false
+   },
+   "Mercedes": {
+    "lat": -34.65172,
+    "lon": -59.43243,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 555.0,
+    "dudosa": false
+   },
+   "San Miguel del Monte": {
+    "lat": -35.5248,
+    "lon": -58.68055,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 3050.0,
+    "dudosa": false
+   },
+   "San Pedro": {
+    "lat": -33.69195,
+    "lon": -59.66891,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 213.0,
+    "dudosa": false
+   },
+   "Azul": {
+    "lat": -36.78782,
+    "lon": -59.85952,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 243.0,
+    "dudosa": false
+   },
+   "Chacabuco": {
+    "lat": -34.64833,
+    "lon": -60.45982,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 360.0,
+    "dudosa": false
+   },
+   "Coronel Pringles": {
+    "lat": -37.98498,
+    "lon": -61.35236,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 335.0,
+    "dudosa": false
+   },
+   "El Remanso": {
+    "lat": -34.39317,
+    "lon": -59.08035,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1219.0,
+    "dudosa": false
+   },
+   "General Madariaga": {
+    "lat": -36.99496,
+    "lon": -57.13293,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 366.0,
+    "dudosa": false
+   },
+   "Lincoln": {
+    "lat": -34.86889,
+    "lon": -61.53497,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 244.0,
+    "dudosa": false
+   },
+   "Los Cardales": {
+    "lat": -38.4013,
+    "lon": -62.21186,
+    "coords_propias": false,
+    "avisos": 1,
+    "mediana_usd": 914.0,
+    "dudosa": false
+   },
+   "Open Door": {
+    "lat": -34.49849,
+    "lon": -59.07217,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 255.0,
+    "dudosa": false
+   },
+   "Pergamino": {
+    "lat": -33.90104,
+    "lon": -60.54027,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 606.0,
+    "dudosa": false
+   },
+   "Pueblo Nuevo": {
+    "lat": -38.4013,
+    "lon": -62.21186,
+    "coords_propias": false,
+    "avisos": 1,
+    "mediana_usd": 303.0,
+    "dudosa": false
+   },
+   "San Nicolás de los Arroyos": {
+    "lat": -33.36726,
+    "lon": -60.19762,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 548.0,
+    "dudosa": false
+   },
+   "Santa Trinidad": {
+    "lat": -37.48627,
+    "lon": -61.92387,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 212.0,
+    "dudosa": false
+   },
+   "Veinticinco de Mayo": {
+    "lat": -35.42641,
+    "lon": -60.15512,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 457.0,
+    "dudosa": false
+   },
+   "Villa Argüello": {
+    "lat": -34.90587,
+    "lon": -57.92527,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 366.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Capital Federal": {
+  "lat": -34.59484,
+  "lon": -58.4215,
+  "avisos": 4352,
+  "localidades": {
+   "Palermo": {
+    "lat": -34.58168,
+    "lon": -58.42278,
+    "coords_propias": true,
+    "avisos": 592,
+    "mediana_usd": 1036.0,
+    "dudosa": false
+   },
+   "Belgrano": {
+    "lat": -34.563,
+    "lon": -58.45604,
+    "coords_propias": true,
+    "avisos": 423,
+    "mediana_usd": 792.0,
+    "dudosa": false
+   },
+   "Puerto Madero": {
+    "lat": -34.61124,
+    "lon": -58.36263,
+    "coords_propias": true,
+    "avisos": 342,
+    "mediana_usd": 2437.0,
+    "dudosa": false
+   },
+   "Barrio Norte": {
+    "lat": -34.59283,
+    "lon": -58.39879,
+    "coords_propias": true,
+    "avisos": 310,
+    "mediana_usd": 833.0,
+    "dudosa": false
+   },
+   "Recoleta": {
+    "lat": -34.59112,
+    "lon": -58.39179,
+    "coords_propias": true,
+    "avisos": 309,
+    "mediana_usd": 1042.0,
+    "dudosa": false
+   },
+   "Capital Federal": {
+    "lat": -34.60181,
+    "lon": -58.41574,
+    "coords_propias": true,
+    "avisos": 189,
+    "mediana_usd": 1778.0,
+    "dudosa": false
+   },
+   "Caballito": {
+    "lat": -34.6196,
+    "lon": -58.44334,
+    "coords_propias": true,
+    "avisos": 160,
+    "mediana_usd": 515.0,
+    "dudosa": false
+   },
+   "Centro / Microcentro": {
+    "lat": -34.60543,
+    "lon": -58.3754,
+    "coords_propias": true,
+    "avisos": 129,
+    "mediana_usd": 1523.0,
+    "dudosa": false
+   },
+   "Villa Crespo": {
+    "lat": -34.59888,
+    "lon": -58.44043,
+    "coords_propias": true,
+    "avisos": 128,
+    "mediana_usd": 725.0,
+    "dudosa": false
+   },
+   "Nuñez": {
+    "lat": -34.54793,
+    "lon": -58.46459,
+    "coords_propias": true,
+    "avisos": 117,
+    "mediana_usd": 910.0,
+    "dudosa": false
+   },
+   "Balvanera": {
+    "lat": -34.60591,
+    "lon": -58.40186,
+    "coords_propias": true,
+    "avisos": 110,
+    "mediana_usd": 492.0,
+    "dudosa": false
+   },
+   "Villa Urquiza": {
+    "lat": -34.57392,
+    "lon": -58.48417,
+    "coords_propias": true,
+    "avisos": 96,
+    "mediana_usd": 517.0,
+    "dudosa": false
+   },
+   "Retiro": {
+    "lat": -34.59632,
+    "lon": -58.37857,
+    "coords_propias": true,
+    "avisos": 91,
+    "mediana_usd": 1158.0,
+    "dudosa": false
+   },
+   "Almagro": {
+    "lat": -34.60584,
+    "lon": -58.42226,
+    "coords_propias": true,
+    "avisos": 89,
+    "mediana_usd": 485.0,
+    "dudosa": false
+   },
+   "Flores": {
+    "lat": -34.63033,
+    "lon": -58.46484,
+    "coords_propias": true,
+    "avisos": 83,
+    "mediana_usd": 427.0,
+    "dudosa": false
+   },
+   "Palermo Hollywood": {
+    "lat": -34.58185,
+    "lon": -58.43437,
+    "coords_propias": true,
+    "avisos": 81,
+    "mediana_usd": 1097.0,
+    "dudosa": false
+   },
+   "San Telmo": {
+    "lat": -34.62006,
+    "lon": -58.37312,
+    "coords_propias": true,
+    "avisos": 76,
+    "mediana_usd": 792.0,
+    "dudosa": false
+   },
+   "San Nicolás": {
+    "lat": -34.60295,
+    "lon": -58.37943,
+    "coords_propias": true,
+    "avisos": 69,
+    "mediana_usd": 667.0,
+    "dudosa": false
+   },
+   "Palermo Chico": {
+    "lat": -34.57761,
+    "lon": -58.40834,
+    "coords_propias": true,
+    "avisos": 66,
+    "mediana_usd": 2388.0,
+    "dudosa": false
+   },
+   "Floresta": {
+    "lat": -34.62825,
+    "lon": -58.48424,
+    "coords_propias": true,
+    "avisos": 53,
+    "mediana_usd": 455.0,
+    "dudosa": false
+   },
+   "Palermo Soho": {
+    "lat": -34.58738,
+    "lon": -58.42612,
+    "coords_propias": true,
+    "avisos": 51,
+    "mediana_usd": 823.0,
+    "dudosa": false
+   },
+   "Las Cañitas": {
+    "lat": -34.56951,
+    "lon": -58.43308,
+    "coords_propias": true,
+    "avisos": 48,
+    "mediana_usd": 897.0,
+    "dudosa": false
+   },
+   "Congreso": {
+    "lat": -34.609,
+    "lon": -58.3899,
+    "coords_propias": true,
+    "avisos": 47,
+    "mediana_usd": 640.0,
+    "dudosa": false
+   },
+   "Barracas": {
+    "lat": -34.64004,
+    "lon": -58.37384,
+    "coords_propias": true,
+    "avisos": 46,
+    "mediana_usd": 760.0,
+    "dudosa": false
+   },
+   "Colegiales": {
+    "lat": -34.57585,
+    "lon": -58.44873,
+    "coords_propias": true,
+    "avisos": 44,
+    "mediana_usd": 713.0,
+    "dudosa": false
+   },
+   "Once": {
+    "lat": -34.60483,
+    "lon": -58.40407,
+    "coords_propias": true,
+    "avisos": 43,
+    "mediana_usd": 1213.0,
+    "dudosa": false
+   },
+   "Mataderos": {
+    "lat": -34.65448,
+    "lon": -58.5048,
+    "coords_propias": true,
+    "avisos": 41,
+    "mediana_usd": 424.0,
+    "dudosa": false
+   },
+   "Villa Devoto": {
+    "lat": -34.60286,
+    "lon": -58.51227,
+    "coords_propias": true,
+    "avisos": 40,
+    "mediana_usd": 663.0,
+    "dudosa": false
+   },
+   "Villa del Parque": {
+    "lat": -34.60056,
+    "lon": -58.48705,
+    "coords_propias": true,
+    "avisos": 37,
+    "mediana_usd": 487.0,
+    "dudosa": false
+   },
+   "Monserrat": {
+    "lat": -34.61273,
+    "lon": -58.38136,
+    "coords_propias": true,
+    "avisos": 35,
+    "mediana_usd": 975.0,
+    "dudosa": false
+   },
+   "Villa Lugano": {
+    "lat": -34.67952,
+    "lon": -58.47549,
+    "coords_propias": true,
+    "avisos": 32,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Chacarita": {
+    "lat": -34.58658,
+    "lon": -58.44916,
+    "coords_propias": true,
+    "avisos": 29,
+    "mediana_usd": 970.0,
+    "dudosa": false
+   },
+   "Boca": {
+    "lat": -34.63523,
+    "lon": -58.36174,
+    "coords_propias": true,
+    "avisos": 24,
+    "mediana_usd": 538.0,
+    "dudosa": false
+   },
+   "Boedo": {
+    "lat": -34.62686,
+    "lon": -58.41647,
+    "coords_propias": true,
+    "avisos": 22,
+    "mediana_usd": 485.0,
+    "dudosa": false
+   },
+   "Liniers": {
+    "lat": -34.64034,
+    "lon": -58.51953,
+    "coords_propias": true,
+    "avisos": 22,
+    "mediana_usd": 435.0,
+    "dudosa": false
+   },
+   "Saavedra": {
+    "lat": -34.55169,
+    "lon": -58.48367,
+    "coords_propias": true,
+    "avisos": 22,
+    "mediana_usd": 713.0,
+    "dudosa": false
+   },
+   "San Cristobal": {
+    "lat": -34.6232,
+    "lon": -58.39675,
+    "coords_propias": true,
+    "avisos": 22,
+    "mediana_usd": 729.0,
+    "dudosa": false
+   },
+   "Villa Luro": {
+    "lat": -34.63852,
+    "lon": -58.50189,
+    "coords_propias": true,
+    "avisos": 22,
+    "mediana_usd": 450.0,
+    "dudosa": false
+   },
+   "Paternal": {
+    "lat": -34.60283,
+    "lon": -58.4662,
+    "coords_propias": true,
+    "avisos": 21,
+    "mediana_usd": 594.0,
+    "dudosa": false
+   },
+   "Tribunales": {
+    "lat": -34.60201,
+    "lon": -58.38534,
+    "coords_propias": true,
+    "avisos": 21,
+    "mediana_usd": 731.0,
+    "dudosa": false
+   },
+   "Coghlan": {
+    "lat": -34.56186,
+    "lon": -58.47585,
+    "coords_propias": true,
+    "avisos": 17,
+    "mediana_usd": 548.0,
+    "dudosa": false
+   },
+   "Parque Patricios": {
+    "lat": -34.6366,
+    "lon": -58.40086,
+    "coords_propias": true,
+    "avisos": 17,
+    "mediana_usd": 481.0,
+    "dudosa": false
+   },
+   "Abasto": {
+    "lat": -34.60394,
+    "lon": -58.40995,
+    "coords_propias": true,
+    "avisos": 16,
+    "mediana_usd": 547.0,
+    "dudosa": false
+   },
+   "Parque Centenario": {
+    "lat": -34.60619,
+    "lon": -58.43733,
+    "coords_propias": true,
+    "avisos": 14,
+    "mediana_usd": 684.0,
+    "dudosa": false
+   },
+   "Monte Castro": {
+    "lat": -34.62074,
+    "lon": -58.50611,
+    "coords_propias": true,
+    "avisos": 12,
+    "mediana_usd": 486.0,
+    "dudosa": false
+   },
+   "Agronomía": {
+    "lat": -34.5928,
+    "lon": -58.48958,
+    "coords_propias": true,
+    "avisos": 9,
+    "mediana_usd": 548.0,
+    "dudosa": false
+   },
+   "Villa Pueyrredón": {
+    "lat": -34.58534,
+    "lon": -58.50547,
+    "coords_propias": true,
+    "avisos": 9,
+    "mediana_usd": 485.0,
+    "dudosa": false
+   },
+   "Constitución": {
+    "lat": -34.62542,
+    "lon": -58.38545,
+    "coords_propias": true,
+    "avisos": 8,
+    "mediana_usd": 851.0,
+    "dudosa": false
+   },
+   "Parque Chacabuco": {
+    "lat": -34.63469,
+    "lon": -58.4372,
+    "coords_propias": true,
+    "avisos": 8,
+    "mediana_usd": 545.0,
+    "dudosa": false
+   },
+   "Pompeya": {
+    "lat": -34.65086,
+    "lon": -58.41872,
+    "coords_propias": true,
+    "avisos": 8,
+    "mediana_usd": 1216.0,
+    "dudosa": false
+   },
+   "Palermo Viejo": {
+    "lat": -34.5889,
+    "lon": -58.42426,
+    "coords_propias": true,
+    "avisos": 7,
+    "mediana_usd": 518.0,
+    "dudosa": false
+   },
+   "Villa General Mitre": {
+    "lat": -34.61093,
+    "lon": -58.46974,
+    "coords_propias": true,
+    "avisos": 7,
+    "mediana_usd": 579.0,
+    "dudosa": false
+   },
+   "Villa Ortuzar": {
+    "lat": -34.58093,
+    "lon": -58.47448,
+    "coords_propias": true,
+    "avisos": 7,
+    "mediana_usd": 515.0,
+    "dudosa": false
+   },
+   "Villa Riachuelo": {
+    "lat": -34.68701,
+    "lon": -58.47692,
+    "coords_propias": true,
+    "avisos": 6,
+    "mediana_usd": 313.0,
+    "dudosa": false
+   },
+   "Velez Sarsfield": {
+    "lat": -34.6277,
+    "lon": -58.49971,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 667.0,
+    "dudosa": false
+   },
+   "Versalles": {
+    "lat": -34.63308,
+    "lon": -58.52296,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 609.0,
+    "dudosa": false
+   },
+   "Parque Chas": {
+    "lat": -34.58423,
+    "lon": -58.4787,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 578.0,
+    "dudosa": false
+   },
+   "Parque Avellaneda": {
+    "lat": -34.64444,
+    "lon": -58.49117,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 457.0,
+    "dudosa": false
+   },
+   "Villa Real": {
+    "lat": -34.62001,
+    "lon": -58.5261,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 667.0,
+    "dudosa": false
+   },
+   "Villa Santa Rita": {
+    "lat": -34.61092,
+    "lon": -58.4776,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 667.0,
+    "dudosa": false
+   },
+   "Catalinas": {
+    "lat": -34.5969,
+    "lon": -58.37121,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 7350.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Catamarca": {
+  "lat": -38.4161,
+  "lon": -63.61667,
+  "avisos": 174,
+  "localidades": {
+   "Manantiales": {
+    "lat": -38.4161,
+    "lon": -63.61667,
+    "coords_propias": false,
+    "avisos": 169,
+    "mediana_usd": 6300.0,
+    "dudosa": true
+   },
+   "La Loma": {
+    "lat": -38.4161,
+    "lon": -63.61667,
+    "coords_propias": false,
+    "avisos": 4,
+    "mediana_usd": 1900.0,
+    "dudosa": true
+   },
+   "Colonia Nueva Coneta": {
+    "lat": -38.4161,
+    "lon": -63.61667,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 304.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Chaco": {
+  "lat": -27.46826,
+  "lon": -58.97135,
+  "avisos": 3,
+  "localidades": {
+   "Resistencia": {
+    "lat": -27.46826,
+    "lon": -58.97135,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 414.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Chubut": {
+  "lat": -42.91318,
+  "lon": -67.48152,
+  "avisos": 32,
+  "localidades": {
+   "Chubut": {
+    "lat": -42.78183,
+    "lon": -65.03186,
+    "coords_propias": true,
+    "avisos": 12,
+    "mediana_usd": 492.0,
+    "dudosa": false
+   },
+   "Esquel": {
+    "lat": -42.91767,
+    "lon": -71.32445,
+    "coords_propias": true,
+    "avisos": 10,
+    "mediana_usd": 562.0,
+    "dudosa": false
+   },
+   "Comodoro Rivadavia": {
+    "lat": -45.86378,
+    "lon": -67.4861,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 728.0,
+    "dudosa": false
+   },
+   "Rada Tilly": {
+    "lat": -45.9271,
+    "lon": -67.5611,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 728.0,
+    "dudosa": false
+   },
+   "Trelew": {
+    "lat": -43.26223,
+    "lon": -65.29214,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 667.0,
+    "dudosa": false
+   },
+   "Trevelín": {
+    "lat": -43.07694,
+    "lon": -71.46588,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 546.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Corrientes": {
+  "lat": -27.5409,
+  "lon": -56.69935,
+  "avisos": 8,
+  "localidades": {
+   "Ituzaingó": {
+    "lat": -27.56541,
+    "lon": -56.68841,
+    "coords_propias": true,
+    "avisos": 6,
+    "mediana_usd": 88.0,
+    "dudosa": false
+   },
+   "Corrientes": {
+    "lat": -27.47788,
+    "lon": -58.81856,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1152.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Córdoba": {
+  "lat": -31.41122,
+  "lon": -64.19406,
+  "avisos": 690,
+  "localidades": {
+   "Córdoba": {
+    "lat": -31.40976,
+    "lon": -64.1897,
+    "coords_propias": true,
+    "avisos": 556,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Villa Carlos Paz": {
+    "lat": -31.4207,
+    "lon": -64.49924,
+    "coords_propias": true,
+    "avisos": 40,
+    "mediana_usd": 350.0,
+    "dudosa": false
+   },
+   "Punilla": {
+    "lat": -31.41399,
+    "lon": -64.49652,
+    "coords_propias": true,
+    "avisos": 36,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "Villa Allende": {
+    "lat": -31.30626,
+    "lon": -64.2871,
+    "coords_propias": true,
+    "avisos": 12,
+    "mediana_usd": 396.0,
+    "dudosa": false
+   },
+   "San Francisco": {
+    "lat": -31.42951,
+    "lon": -62.08375,
+    "coords_propias": true,
+    "avisos": 7,
+    "mediana_usd": 256.0,
+    "dudosa": false
+   },
+   "Mendiolaza": {
+    "lat": -31.25824,
+    "lon": -64.30442,
+    "coords_propias": true,
+    "avisos": 6,
+    "mediana_usd": 546.0,
+    "dudosa": false
+   },
+   "Río Cuarto": {
+    "lat": -33.12008,
+    "lon": -64.34237,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 424.0,
+    "dudosa": false
+   },
+   "Villa General Belgrano": {
+    "lat": -31.96798,
+    "lon": -64.54518,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 396.0,
+    "dudosa": false
+   },
+   "Río Tercero": {
+    "lat": -32.18454,
+    "lon": -64.12949,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Embalse": {
+    "lat": -32.19784,
+    "lon": -64.40119,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 427.0,
+    "dudosa": false
+   },
+   "La Calera": {
+    "lat": -31.35785,
+    "lon": -64.31121,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 713.0,
+    "dudosa": false
+   },
+   "San Vicente": {
+    "lat": -31.42187,
+    "lon": -64.14734,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 961.0,
+    "dudosa": false
+   },
+   "Santa María": {
+    "lat": -32.38318,
+    "lon": -63.2661,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 515.0,
+    "dudosa": false
+   },
+   "Unquillo": {
+    "lat": -31.23274,
+    "lon": -64.31868,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 1760.0,
+    "dudosa": false
+   },
+   "Cosquín": {
+    "lat": -31.23574,
+    "lon": -64.46374,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1523.0,
+    "dudosa": false
+   },
+   "Cruz del Eje": {
+    "lat": -30.73243,
+    "lon": -64.79352,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 68842.0,
+    "dudosa": false
+   },
+   "La Granja": {
+    "lat": -31.01376,
+    "lon": -64.26854,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1219.0,
+    "dudosa": false
+   },
+   "Las Palmas": {
+    "lat": -31.40208,
+    "lon": -64.23695,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 455.0,
+    "dudosa": false
+   },
+   "Los Reartes": {
+    "lat": -31.91939,
+    "lon": -64.57624,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 305.0,
+    "dudosa": false
+   },
+   "Mina Clavero": {
+    "lat": -31.71856,
+    "lon": -64.99595,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "Río Ceballos": {
+    "lat": -31.22616,
+    "lon": -64.31703,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 728.0,
+    "dudosa": false
+   },
+   "Villa Cura Brochero": {
+    "lat": -31.66675,
+    "lon": -65.01731,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 200.0,
+    "dudosa": false
+   },
+   "Villa Giardino": {
+    "lat": -31.42078,
+    "lon": -64.49921,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 305.0,
+    "dudosa": false
+   },
+   "Villa del Dique": {
+    "lat": -32.16687,
+    "lon": -64.45419,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 256.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Entre Ríos": {
+  "lat": -31.73449,
+  "lon": -60.51034,
+  "avisos": 231,
+  "localidades": {
+   "Montoya": {
+    "lat": -31.73449,
+    "lon": -60.51034,
+    "coords_propias": false,
+    "avisos": 167,
+    "mediana_usd": 9000.0,
+    "dudosa": true
+   },
+   "Paraná": {
+    "lat": -31.73374,
+    "lon": -60.52778,
+    "coords_propias": true,
+    "avisos": 31,
+    "mediana_usd": 424.0,
+    "dudosa": false
+   },
+   "Concordia": {
+    "lat": -31.39575,
+    "lon": -58.01767,
+    "coords_propias": true,
+    "avisos": 10,
+    "mediana_usd": 343.0,
+    "dudosa": false
+   },
+   "Villa Urquiza": {
+    "lat": -31.73449,
+    "lon": -60.51034,
+    "coords_propias": false,
+    "avisos": 8,
+    "mediana_usd": 2285.0,
+    "dudosa": false
+   },
+   "Concepción del Uruguay": {
+    "lat": -32.48769,
+    "lon": -58.23381,
+    "coords_propias": true,
+    "avisos": 6,
+    "mediana_usd": 324.0,
+    "dudosa": false
+   },
+   "Colón": {
+    "lat": -32.21822,
+    "lon": -58.14347,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 282.0,
+    "dudosa": false
+   },
+   "Gualeguay": {
+    "lat": -33.13653,
+    "lon": -59.31604,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 259.0,
+    "dudosa": false
+   },
+   "Caseros": {
+    "lat": -32.4695,
+    "lon": -58.48069,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "Oro Verde": {
+    "lat": -31.82828,
+    "lon": -60.52191,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 195.0,
+    "dudosa": false
+   },
+   "San Benito": {
+    "lat": -31.76809,
+    "lon": -60.42572,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 274.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Jujuy": {
+  "lat": -24.19084,
+  "lon": -65.30472,
+  "avisos": 18,
+  "localidades": {
+   "Portezuelo": {
+    "lat": -24.19084,
+    "lon": -65.30472,
+    "coords_propias": false,
+    "avisos": 17,
+    "mediana_usd": 2300.0,
+    "dudosa": true
+   },
+   "Jujuy": {
+    "lat": -24.19084,
+    "lon": -65.30472,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 212.0,
+    "dudosa": false
+   }
+  }
+ },
+ "La Pampa": {
+  "lat": -36.6266,
+  "lon": -64.28734,
+  "avisos": 27,
+  "localidades": {
+   "Santa Rosa": {
+    "lat": -36.62155,
+    "lon": -64.28239,
+    "coords_propias": true,
+    "avisos": 23,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "La Pampa": {
+    "lat": -36.62748,
+    "lon": -64.28866,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 424.0,
+    "dudosa": false
+   },
+   "Toay": {
+    "lat": -36.66951,
+    "lon": -64.36572,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 318.0,
+    "dudosa": false
+   }
+  }
+ },
+ "La Rioja": {
+  "lat": -29.41345,
+  "lon": -66.85646,
+  "avisos": 12,
+  "localidades": {
+   "La Rioja": {
+    "lat": -29.41345,
+    "lon": -66.85646,
+    "coords_propias": true,
+    "avisos": 12,
+    "mediana_usd": 344.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Mendoza": {
+  "lat": -32.90811,
+  "lon": -68.82731,
+  "avisos": 139,
+  "localidades": {
+   "San Rafael": {
+    "lat": -34.64052,
+    "lon": -68.28963,
+    "coords_propias": true,
+    "avisos": 81,
+    "mediana_usd": 7000.0,
+    "dudosa": true
+   },
+   "Mendoza": {
+    "lat": -32.89018,
+    "lon": -68.8402,
+    "coords_propias": true,
+    "avisos": 19,
+    "mediana_usd": 457.0,
+    "dudosa": false
+   },
+   "Dorrego": {
+    "lat": -32.90811,
+    "lon": -68.82731,
+    "coords_propias": true,
+    "avisos": 15,
+    "mediana_usd": 606.0,
+    "dudosa": false
+   },
+   "Godoy Cruz": {
+    "lat": -32.92396,
+    "lon": -68.84789,
+    "coords_propias": true,
+    "avisos": 7,
+    "mediana_usd": 408.0,
+    "dudosa": false
+   },
+   "Villa Nueva": {
+    "lat": -32.90002,
+    "lon": -68.78285,
+    "coords_propias": true,
+    "avisos": 7,
+    "mediana_usd": 303.0,
+    "dudosa": false
+   },
+   "Luján de Cuyo": {
+    "lat": -32.99968,
+    "lon": -68.88618,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Buena Nueva": {
+    "lat": -32.90928,
+    "lon": -68.75341,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 394.0,
+    "dudosa": false
+   },
+   "Chacras de Coria": {
+    "lat": -32.90811,
+    "lon": -68.82731,
+    "coords_propias": false,
+    "avisos": 1,
+    "mediana_usd": 1213.0,
+    "dudosa": false
+   },
+   "Las Heras": {
+    "lat": -32.86634,
+    "lon": -68.82358,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1219.0,
+    "dudosa": false
+   },
+   "Pedro Molina": {
+    "lat": -32.87918,
+    "lon": -68.82626,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 485.0,
+    "dudosa": false
+   },
+   "San Martín": {
+    "lat": -33.08731,
+    "lon": -68.47827,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 1158.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Misiones": {
+  "lat": -27.37259,
+  "lon": -55.89793,
+  "avisos": 174,
+  "localidades": {
+   "Posadas": {
+    "lat": -27.37263,
+    "lon": -55.9008,
+    "coords_propias": true,
+    "avisos": 149,
+    "mediana_usd": 335.0,
+    "dudosa": false
+   },
+   "Misiones": {
+    "lat": -25.97148,
+    "lon": -54.57207,
+    "coords_propias": true,
+    "avisos": 8,
+    "mediana_usd": 161.0,
+    "dudosa": false
+   },
+   "Oberá": {
+    "lat": -27.48145,
+    "lon": -55.11294,
+    "coords_propias": true,
+    "avisos": 6,
+    "mediana_usd": 97.0,
+    "dudosa": false
+   },
+   "Puerto Iguazú": {
+    "lat": -25.60045,
+    "lon": -54.57436,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 170.0,
+    "dudosa": false
+   },
+   "Garupá": {
+    "lat": -27.47485,
+    "lon": -55.86928,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 1645.0,
+    "dudosa": false
+   },
+   "Apóstoles": {
+    "lat": -27.91674,
+    "lon": -55.75411,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 304.0,
+    "dudosa": false
+   },
+   "Puerto Esperanza": {
+    "lat": -26.02422,
+    "lon": -54.6144,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 274.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Neuquén": {
+  "lat": -38.94699,
+  "lon": -68.07587,
+  "avisos": 112,
+  "localidades": {
+   "Neuquén": {
+    "lat": -38.95176,
+    "lon": -68.05631,
+    "coords_propias": true,
+    "avisos": 51,
+    "mediana_usd": 837.0,
+    "dudosa": false
+   },
+   "Confluencia": {
+    "lat": -38.95004,
+    "lon": -68.06797,
+    "coords_propias": true,
+    "avisos": 24,
+    "mediana_usd": 864.0,
+    "dudosa": false
+   },
+   "Rincón de los Sauces": {
+    "lat": -37.39399,
+    "lon": -68.92677,
+    "coords_propias": true,
+    "avisos": 22,
+    "mediana_usd": 670.0,
+    "dudosa": false
+   },
+   "Lácar": {
+    "lat": -40.15869,
+    "lon": -71.3567,
+    "coords_propias": true,
+    "avisos": 9,
+    "mediana_usd": 940.0,
+    "dudosa": false
+   },
+   "Añelo": {
+    "lat": -38.3521,
+    "lon": -68.78175,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 960.0,
+    "dudosa": false
+   },
+   "San Martín de los Andes": {
+    "lat": -40.15721,
+    "lon": -71.35244,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 3595.0,
+    "dudosa": false
+   },
+   "San Patricio del Chañar": {
+    "lat": -38.62558,
+    "lon": -68.29816,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 788.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Río Negro": {
+  "lat": -41.12757,
+  "lon": -71.3048,
+  "avisos": 65,
+  "localidades": {
+   "San Carlos de Bariloche": {
+    "lat": -41.13439,
+    "lon": -71.31476,
+    "coords_propias": true,
+    "avisos": 46,
+    "mediana_usd": 547.0,
+    "dudosa": false
+   },
+   "Cipolletti": {
+    "lat": -38.94309,
+    "lon": -67.98904,
+    "coords_propias": true,
+    "avisos": 8,
+    "mediana_usd": 1092.0,
+    "dudosa": false
+   },
+   "General Roca": {
+    "lat": -38.94268,
+    "lon": -67.99744,
+    "coords_propias": true,
+    "avisos": 7,
+    "mediana_usd": 701.0,
+    "dudosa": false
+   },
+   "Choele Choel": {
+    "lat": -39.29228,
+    "lon": -65.66031,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 606.0,
+    "dudosa": false
+   },
+   "General Fernández Oro": {
+    "lat": -38.9502,
+    "lon": -67.93185,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 485.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Salta": {
+  "lat": -24.78017,
+  "lon": -65.41152,
+  "avisos": 26,
+  "localidades": {
+   "Salta": {
+    "lat": -24.78017,
+    "lon": -65.41152,
+    "coords_propias": true,
+    "avisos": 26,
+    "mediana_usd": 485.0,
+    "dudosa": false
+   }
+  }
+ },
+ "San Luis": {
+  "lat": -33.29753,
+  "lon": -66.33505,
+  "avisos": 47,
+  "localidades": {
+   "San Luis": {
+    "lat": -33.29914,
+    "lon": -66.33775,
+    "coords_propias": true,
+    "avisos": 36,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "La Punta": {
+    "lat": -33.18094,
+    "lon": -66.30334,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 353.0,
+    "dudosa": false
+   },
+   "Potrero de los Funes": {
+    "lat": -33.21705,
+    "lon": -66.22454,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 394.0,
+    "dudosa": false
+   },
+   "Merlo": {
+    "lat": -32.31939,
+    "lon": -65.00082,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 728.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Santa Cruz": {
+  "lat": -46.44612,
+  "lon": -67.52386,
+  "avisos": 22,
+  "localidades": {
+   "Caleta Olivia": {
+    "lat": -46.44357,
+    "lon": -67.5216,
+    "coords_propias": true,
+    "avisos": 18,
+    "mediana_usd": 546.0,
+    "dudosa": false
+   },
+   "El Calafate": {
+    "lat": -50.3404,
+    "lon": -72.27426,
+    "coords_propias": true,
+    "avisos": 3,
+    "mediana_usd": 667.0,
+    "dudosa": false
+   },
+   "Perito Moreno": {
+    "lat": -46.59423,
+    "lon": -70.93023,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 910.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Santa Fe": {
+  "lat": -32.94424,
+  "lon": -60.6566,
+  "avisos": 364,
+  "localidades": {
+   "Rosario": {
+    "lat": -32.94895,
+    "lon": -60.64757,
+    "coords_propias": true,
+    "avisos": 280,
+    "mediana_usd": 366.0,
+    "dudosa": false
+   },
+   "Santa Fe": {
+    "lat": -31.63789,
+    "lon": -60.70354,
+    "coords_propias": true,
+    "avisos": 43,
+    "mediana_usd": 455.0,
+    "dudosa": false
+   },
+   "Castellanos": {
+    "lat": -31.25196,
+    "lon": -61.49039,
+    "coords_propias": true,
+    "avisos": 12,
+    "mediana_usd": 390.0,
+    "dudosa": false
+   },
+   "Funes": {
+    "lat": -32.91427,
+    "lon": -60.80776,
+    "coords_propias": true,
+    "avisos": 6,
+    "mediana_usd": 449.0,
+    "dudosa": false
+   },
+   "Roldán": {
+    "lat": -32.90435,
+    "lon": -60.89883,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 487.0,
+    "dudosa": false
+   },
+   "Santo Tomé": {
+    "lat": -31.67892,
+    "lon": -60.76997,
+    "coords_propias": true,
+    "avisos": 5,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   },
+   "Granadero Baigorria": {
+    "lat": -32.86145,
+    "lon": -60.70157,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 378.0,
+    "dudosa": false
+   },
+   "San Lorenzo": {
+    "lat": -32.748,
+    "lon": -60.73983,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 334.0,
+    "dudosa": false
+   },
+   "Colastiné": {
+    "lat": -31.62054,
+    "lon": -60.60609,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 910.0,
+    "dudosa": false
+   },
+   "Esperanza": {
+    "lat": -31.44703,
+    "lon": -60.93825,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 305.0,
+    "dudosa": false
+   },
+   "Reconquista": {
+    "lat": -29.11206,
+    "lon": -59.67684,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 273.0,
+    "dudosa": false
+   },
+   "San José del Rincón": {
+    "lat": -31.60486,
+    "lon": -60.57625,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 731.0,
+    "dudosa": false
+   },
+   "Villa Gobernador Gálvez": {
+    "lat": -33.01869,
+    "lon": -60.61831,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 364.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Santiago Del Estero": {
+  "lat": -27.72823,
+  "lon": -64.23118,
+  "avisos": 2,
+  "localidades": {
+   "La Banda": {
+    "lat": -27.72823,
+    "lon": -64.23118,
+    "coords_propias": true,
+    "avisos": 2,
+    "mediana_usd": 152.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Tierra Del Fuego": {
+  "lat": -53.7824,
+  "lon": -67.71555,
+  "avisos": 34,
+  "localidades": {
+   "Río Grande": {
+    "lat": -53.7824,
+    "lon": -67.71532,
+    "coords_propias": true,
+    "avisos": 33,
+    "mediana_usd": 594.0,
+    "dudosa": false
+   },
+   "Ushuaia": {
+    "lat": -54.79286,
+    "lon": -68.27296,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 667.0,
+    "dudosa": false
+   }
+  }
+ },
+ "Tucumán": {
+  "lat": -26.83338,
+  "lon": -65.20632,
+  "avisos": 40,
+  "localidades": {
+   "San Miguel de Tucumán": {
+    "lat": -26.83092,
+    "lon": -65.20632,
+    "coords_propias": true,
+    "avisos": 34,
+    "mediana_usd": 388.0,
+    "dudosa": false
+   },
+   "Tucumán": {
+    "lat": -26.83372,
+    "lon": -65.20386,
+    "coords_propias": true,
+    "avisos": 4,
+    "mediana_usd": 236.0,
+    "dudosa": false
+   },
+   "Tafí del Valle": {
+    "lat": -26.85167,
+    "lon": -65.70982,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 183.0,
+    "dudosa": false
+   },
+   "Yerba Buena": {
+    "lat": -26.83025,
+    "lon": -65.26085,
+    "coords_propias": true,
+    "avisos": 1,
+    "mediana_usd": 487.0,
+    "dudosa": false
+   }
+  }
+ }
+}

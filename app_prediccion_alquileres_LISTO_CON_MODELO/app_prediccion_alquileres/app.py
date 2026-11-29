@@ -19,6 +19,8 @@ import streamlit.components.v1 as components
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_PATH = BASE_DIR / "modelo" / "pipeline_gradient_boosting.joblib"
 CATEGORIES_PATH = BASE_DIR / "modelo" / "categorias.json"
+# Provincia -> localidades con mediana de lat/lon, generado con scripts/generar_localidades.py
+LOCALIDADES_PATH = BASE_DIR / "modelo" / "localidades.json"
 
 FEATURES = [
     "surface_total_in_m2",
@@ -175,10 +177,16 @@ def ver_fotos(fotos: list[dict]) -> None:
     st.caption("Imágenes ilustrativas de Unsplash; no corresponden al inmueble real.")
 
 
-def consulta_maps(fila: dict, coords_usuario: bool) -> tuple[str, int]:
-    """Texto de búsqueda y zoom para Google Maps (siempre dentro de Argentina)."""
+def consulta_maps(fila: dict, coords_usuario: bool, en_localidad: bool = False) -> tuple[str, int]:
+    """Texto de búsqueda y zoom para Google Maps (siempre dentro de Argentina).
+
+    Con coordenadas del usuario o de la localidad (mediana del dataset) se centra en ese punto;
+    si no, muestra la provincia o zona elegida.
+    """
     if coords_usuario:
         return f'{fila["lat"]},{fila["lon"]}', 15
+    if en_localidad and not math.isnan(fila["lat"]):
+        return f'{fila["lat"]},{fila["lon"]}', 13
     zona = fila["state_name"] if isinstance(fila["state_name"], str) else None
     if zona in ZONAS:
         _, _, busqueda, zoom, _ = ZONAS[zona]
@@ -328,7 +336,8 @@ def load_model(path: str):
 
 
 @st.cache_data(show_spinner=False)
-def load_categories(path: str) -> dict:
+def load_categories(path: str, mtime: float = 0.0) -> dict:
+    # mtime forma parte de la clave de caché: si el archivo cambia, se vuelve a leer.
     with open(path, encoding="utf-8") as fh:
         return json.load(fh)
 
@@ -341,9 +350,44 @@ def esc(value) -> str:
     return html.escape(str(value))
 
 
-categorias = load_categories(str(CATEGORIES_PATH)) if CATEGORIES_PATH.exists() else {}
-provincias = categorias.get("provincias", [])
-localidades = categorias.get("localidades", [])
+categorias = (load_categories(str(CATEGORIES_PATH), CATEGORIES_PATH.stat().st_mtime)
+              if CATEGORIES_PATH.exists() else {})
+geo = (load_categories(str(LOCALIDADES_PATH), LOCALIDADES_PATH.stat().st_mtime)
+       if LOCALIDADES_PATH.exists() else {})
+provincias = sorted(geo) if geo else categorias.get("provincias", [])
+
+
+def localidades_de(provincia: str | None) -> list[str]:
+    """Localidades de la provincia elegida (alfabéticas); sin datos geográficos, todas."""
+    if geo and provincia in geo:
+        return sorted(geo[provincia]["localidades"])
+    return categorias.get("localidades", [])
+
+
+def localidad_principal(provincia: str | None) -> str | None:
+    """La localidad con más avisos de la provincia (se usa como valor inicial)."""
+    if geo and provincia in geo and geo[provincia]["localidades"]:
+        locs = geo[provincia]["localidades"]  # el JSON viene ordenado por cantidad de avisos
+        return next((k for k, v in locs.items() if not v.get("dudosa")), next(iter(locs)))
+    return None
+
+
+def info_localidad(provincia: str | None, localidad: str | None) -> dict:
+    if geo and provincia in geo:
+        return geo[provincia]["localidades"].get(localidad, {})
+    return {}
+
+
+def coordenadas_referencia(provincia: str | None, localidad: str | None) -> tuple[float, float, str] | None:
+    """Mediana de lat/lon de la localidad (o de la provincia) en el dataset de entrenamiento."""
+    if geo and provincia in geo:
+        info = geo[provincia]["localidades"].get(localidad)
+        if info and info["coords_propias"]:
+            return info["lat"], info["lon"], f"centro de {localidad}"
+        return geo[provincia]["lat"], geo[provincia]["lon"], f"centro de {provincia}"
+    if provincia in ZONAS:
+        return ZONAS[provincia][0], ZONAS[provincia][1], ZONAS[provincia][4]
+    return None
 
 
 # --------------------------------------------------------------------------- #
@@ -392,11 +436,15 @@ with st.container(key="search_card"):
             placeholder="Elige una provincia",
         )
     with c2:
+        opciones_loc = localidades_de(provincia)
+        inicial = localidad_principal(provincia)
         localidad = st.selectbox(
             "Barrio o localidad",
-            localidades,
-            index=localidades.index("Palermo") if "Palermo" in localidades else None,
-            placeholder="Escribe para buscar (ej. Palermo)",
+            opciones_loc,
+            index=opciones_loc.index(inicial) if inicial in opciones_loc else None,
+            placeholder="Escribe para buscar",
+            key=f"localidad_{provincia}",  # se reinicia al cambiar de provincia
+            help="Solo se muestran las localidades de la provincia elegida que aparecen en los datos.",
         )
     with c3:
         calcular = st.button("Estimar precio", type="primary", width="stretch")
@@ -429,8 +477,8 @@ with st.container(key="search_card"):
             lon = st.number_input("Longitud", min_value=-74.0, max_value=-53.0, value=None,
                                   format="%.5f", placeholder="Ej. -58.43000")
         st.caption(
-            "Si no indicas coordenadas se usan las de la ciudad principal de la provincia elegida "
-            "(por ejemplo, Mendoza capital o Río Gallegos). Las coordenadas exactas mejoran la "
+            "Si no indicas coordenadas se usa el punto central de la localidad elegida, calculado "
+            "con los avisos del dataset de entrenamiento. Las coordenadas exactas mejoran la "
             "estimación porque el modelo aprende la ubicación sobre todo con latitud y longitud."
         )
 
@@ -457,10 +505,11 @@ if calcular:
     else:
         tipo = TIPOS[tipo_label]
         coords_usuario = lat is not None
+        referencia = None
         if coords_usuario:
             lat_m, lon_m = float(lat), float(lon)
-        elif provincia in ZONAS:
-            lat_m, lon_m = ZONAS[provincia][0], ZONAS[provincia][1]
+        elif (ref := coordenadas_referencia(provincia, localidad)) is not None:
+            lat_m, lon_m, referencia = ref
         else:
             lat_m = lon_m = np.nan
         fila = {
@@ -485,6 +534,7 @@ if calcular:
             st.session_state.resultado = {
                 "pred": pred, "fila": fila, "tipo_label": tipo_label, "X": X,
                 "coords_usuario": coords_usuario, "cubierta_asumida": surface_covered_raw is None,
+                "referencia": referencia,
             }
         except Exception as exc:  # noqa: BLE001 - se muestra al usuario
             st.session_state.resultado = None
@@ -515,8 +565,8 @@ else:
     )
     if res["coords_usuario"]:
         coords_txt = f'Coordenadas {fila["lat"]:.4f}, {fila["lon"]:.4f}'
-    elif zona in ZONAS:
-        coords_txt = f"Ubicación aprox.: {ZONAS[zona][4]}"
+    elif res.get("referencia"):
+        coords_txt = f'Ubicación aprox.: {res["referencia"]}'
     else:
         coords_txt = "Sin coordenadas"
 
@@ -554,6 +604,15 @@ else:
         )
         if pred < 0:
             st.warning("El modelo generó un valor negativo, que no es válido para un alquiler. Revisa los datos.")
+        info = info_localidad(zona, lugar)
+        if info.get("dudosa"):
+            st.warning(
+                f"**Estimación poco confiable para {lugar}.** La mayoría de sus avisos en el dataset "
+                "tienen títulos genéricos (\"Casas en …\"), no indican superficie y tienen una mediana de "
+                f"USD {info.get('mediana_usd', 0):,.0f} al mes, muy por encima del resto del país (USD 637). "
+                "Es probable que el precio se haya cargado en pesos como si fueran dólares, y el modelo "
+                "aprendió ese valor inflado."
+            )
         with st.expander("Ver datos enviados al modelo"):
             st.dataframe(res["X"], width="stretch", hide_index=True)
 
@@ -607,9 +666,14 @@ else:
                    "no corresponden a la vivienda real.")
 
     # ---------------- Mapa de Google Maps ---------------- #
-    consulta, zoom = consulta_maps(fila, res["coords_usuario"])
+    en_localidad = bool(res.get("referencia")) and res["referencia"] == f"centro de {lugar}"
+    consulta, zoom = consulta_maps(fila, res["coords_usuario"], en_localidad)
     q = urllib.parse.quote(consulta)
-    subtitulo = consulta if res["coords_usuario"] else f"{lugar} · {consulta}"
+    zona_txt = ZONAS[zona][2] if zona in ZONAS else f"{zona}, Argentina"
+    if res["coords_usuario"]:
+        subtitulo = f"Coordenadas {consulta}"
+    else:
+        subtitulo = f"{lugar} · {zona_txt}"
     st.markdown(
         f'<div class="section-title">Ubicación <span class="sub">{esc(subtitulo)}</span></div>',
         unsafe_allow_html=True,
@@ -624,8 +688,9 @@ else:
         f'<a class="maps-link" href="https://www.google.com/maps/search/?api=1&query={q}" '
         'target="_blank" rel="noopener">Abrir en Google Maps ↗</a>'
         + ("" if res["coords_usuario"] else
-           '<span class="maps-note"> · Vista general de la provincia o zona elegida, '
-           "no la dirección exacta.</span>"),
+           ('<span class="maps-note"> · Punto central de la localidad según los avisos del dataset, '
+            "no la dirección exacta.</span>" if en_localidad else
+            '<span class="maps-note"> · Vista general de la provincia o zona elegida.</span>')),
         unsafe_allow_html=True,
     )
 
