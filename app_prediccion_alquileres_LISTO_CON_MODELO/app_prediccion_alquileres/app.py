@@ -66,14 +66,50 @@ FOTOS = {
     "exterior_HOUSE": ["1600573472550-8090b5e0745e"],
 }
 
-# Nombres de zona del dataset -> texto que Google Maps entiende mejor.
-ZONA_MAPS = {
-    "Capital Federal": "Ciudad Autónoma de Buenos Aires",
-    "Bs.As. G.B.A. Zona Norte": "Gran Buenos Aires",
-    "Bs.As. G.B.A. Zona Oeste": "Gran Buenos Aires",
-    "Bs.As. G.B.A. Zona Sur": "Gran Buenos Aires",
-    "Buenos Aires Costa Atlántica": "Provincia de Buenos Aires",
-    "Buenos Aires Interior": "Provincia de Buenos Aires",
+# Zonas del dataset -> (lat, lon de referencia, búsqueda en Google Maps, zoom, referencia).
+# Las coordenadas son las de la ciudad principal de cada zona. Se envían al modelo cuando
+# el usuario no indica coordenadas, porque el modelo aprende la ubicación sobre todo con lat/lon
+# (sin ellas, el imputador usaría la mediana, que cae en Buenos Aires para cualquier provincia).
+ZONAS = {
+    "Capital Federal": (-34.6037, -58.3816, "Ciudad Autónoma de Buenos Aires, Argentina", 12, "CABA"),
+    "Bs.As. G.B.A. Zona Norte": (-34.4708, -58.5286, "San Isidro, Buenos Aires, Argentina", 11, "San Isidro"),
+    "Bs.As. G.B.A. Zona Oeste": (-34.6534, -58.6198, "Morón, Buenos Aires, Argentina", 11, "Morón"),
+    "Bs.As. G.B.A. Zona Sur": (-34.7609, -58.4043, "Lomas de Zamora, Buenos Aires, Argentina", 11, "Lomas de Zamora"),
+    "Buenos Aires Costa Atlántica": (-38.0055, -57.5426, "Mar del Plata, Buenos Aires, Argentina", 10, "Mar del Plata"),
+    "Buenos Aires Interior": (-34.9214, -57.9545, "Provincia de Buenos Aires, Argentina", 7, "La Plata"),
+    "Catamarca": (-28.4696, -65.7795, "Provincia de Catamarca, Argentina", 7, "San Fernando del Valle de Catamarca"),
+    "Chaco": (-27.4514, -58.9867, "Provincia del Chaco, Argentina", 7, "Resistencia"),
+    "Chubut": (-43.2490, -65.3051, "Provincia del Chubut, Argentina", 6, "Trelew"),
+    "Corrientes": (-27.4692, -58.8306, "Provincia de Corrientes, Argentina", 7, "Corrientes"),
+    "Córdoba": (-31.4201, -64.1888, "Provincia de Córdoba, Argentina", 7, "Córdoba"),
+    "Entre Ríos": (-31.7413, -60.5115, "Provincia de Entre Ríos, Argentina", 7, "Paraná"),
+    "Jujuy": (-24.1858, -65.2995, "Provincia de Jujuy, Argentina", 7, "San Salvador de Jujuy"),
+    "La Pampa": (-36.6203, -64.2906, "Provincia de La Pampa, Argentina", 7, "Santa Rosa"),
+    "La Rioja": (-29.4131, -66.8558, "Provincia de La Rioja, Argentina", 7, "La Rioja"),
+    "Mendoza": (-32.8895, -68.8458, "Provincia de Mendoza, Argentina", 7, "Mendoza"),
+    "Misiones": (-27.3671, -55.8961, "Provincia de Misiones, Argentina", 7, "Posadas"),
+    "Neuquén": (-38.9516, -68.0591, "Provincia del Neuquén, Argentina", 7, "Neuquén"),
+    "Río Negro": (-41.1335, -71.3103, "Provincia de Río Negro, Argentina", 6, "San Carlos de Bariloche"),
+    "Salta": (-24.7821, -65.4232, "Provincia de Salta, Argentina", 6, "Salta"),
+    "San Luis": (-33.2950, -66.3356, "Provincia de San Luis, Argentina", 7, "San Luis"),
+    "Santa Cruz": (-51.6230, -69.2168, "Provincia de Santa Cruz, Argentina", 6, "Río Gallegos"),
+    "Santa Fe": (-32.9442, -60.6505, "Provincia de Santa Fe, Argentina", 7, "Rosario"),
+    "Santiago Del Estero": (-27.7834, -64.2642, "Provincia de Santiago del Estero, Argentina", 7, "Santiago del Estero"),
+    "Tierra Del Fuego": (-54.8019, -68.3030, "Provincia de Tierra del Fuego, Argentina", 7, "Ushuaia"),
+    "Tucumán": (-26.8083, -65.2176, "Provincia de Tucumán, Argentina", 8, "San Miguel de Tucumán"),
+}
+
+# Nombre legible de cada variable original del modelo (para la sección de importancias).
+NOMBRE_VARIABLE = {
+    "surface_covered_in_m2": "Superficie cubierta",
+    "surface_total_in_m2": "Superficie total",
+    "lat": "Ubicación (latitud / longitud)",
+    "lon": "Ubicación (latitud / longitud)",
+    "place_name": "Barrio o localidad",
+    "state_name": "Provincia / zona",
+    "Num_Ambientes": "Ambientes",
+    "Num_Banos": "Baños",
+    "Tipo_Propiedad_Limpia": "Tipo de inmueble",
 }
 
 st.set_page_config(page_title="Estimador de alquileres", page_icon="🏠", layout="wide")
@@ -139,19 +175,32 @@ def ver_fotos(fotos: list[dict]) -> None:
     st.caption("Imágenes ilustrativas de Unsplash; no corresponden al inmueble real.")
 
 
-def consulta_maps(fila: dict) -> tuple[str, int]:
-    """Texto de búsqueda y zoom para Google Maps."""
-    if not math.isnan(fila["lat"]):
+def consulta_maps(fila: dict, coords_usuario: bool) -> tuple[str, int]:
+    """Texto de búsqueda y zoom para Google Maps (siempre dentro de Argentina)."""
+    if coords_usuario:
         return f'{fila["lat"]},{fila["lon"]}', 15
-    lugar = fila["place_name"] if isinstance(fila["place_name"], str) else None
     zona = fila["state_name"] if isinstance(fila["state_name"], str) else None
-    zona_txt = ZONA_MAPS.get(zona, zona) if zona else None
-    partes = [p for p in (lugar, zona_txt, "Argentina") if p]
-    if lugar:
-        return ", ".join(partes), 13
-    if zona:
-        return ", ".join(partes), 9
+    if zona in ZONAS:
+        _, _, busqueda, zoom, _ = ZONAS[zona]
+        return busqueda, zoom
     return "Argentina", 4
+
+
+def importancias_agrupadas(modelo) -> list[tuple[str, float]]:
+    """Suma la importancia de cada columna transformada por variable original."""
+    try:
+        nombres = modelo.named_steps["preprocessor"].get_feature_names_out()
+        valores = modelo.named_steps["model"].feature_importances_
+    except Exception:  # noqa: BLE001 - modelo con otra estructura
+        return []
+    originales = sorted(NOMBRE_VARIABLE, key=len, reverse=True)
+    total: dict[str, float] = {}
+    for nombre, valor in zip(nombres, valores):
+        base = nombre.split("__", 1)[-1]
+        variable = next((o for o in originales if base == o or base.startswith(o + "_")), base)
+        etiqueta = NOMBRE_VARIABLE.get(variable, variable)
+        total[etiqueta] = total.get(etiqueta, 0.0) + float(valor)
+    return sorted(total.items(), key=lambda kv: kv[1], reverse=True)
 
 
 # --------------------------------------------------------------------------- #
@@ -235,6 +284,13 @@ header[data-testid="stHeader"]{background:transparent;height:0}
 .mosaic .more{position:absolute;inset:0;background:rgba(17,24,39,.55);color:#fff;font-weight:700;
   font-size:1.25rem;display:grid;place-items:center}
 .st-key-maps_box iframe{border:0 !important;border-radius:16px;box-shadow:0 4px 16px rgba(17,24,39,.08)}
+.imp-box{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:8px;background:#fff}
+.imp-title{font-weight:700;color:var(--ink);margin-bottom:10px}
+.imp{margin-bottom:8px}
+.imp-top{display:flex;justify-content:space-between;font-size:.84rem;color:#374151}
+.imp-bar{height:6px;background:#F3F4F6;border-radius:999px;overflow:hidden;margin-top:3px}
+.imp-bar i{display:block;height:100%;background:var(--accent);border-radius:999px}
+.imp-note{font-size:.76rem;color:var(--muted);margin-top:6px;line-height:1.35}
 .maps-link{color:var(--accent) !important;font-weight:600;text-decoration:none;font-size:.92rem}
 .maps-note{color:var(--muted);font-size:.85rem}
 
@@ -351,12 +407,17 @@ with st.container(key="search_card"):
     with f2:
         num_ambientes = st.number_input("Ambientes", min_value=1, max_value=15, value=3)
     with f3:
-        num_banos = st.number_input("Baños", min_value=1, max_value=10, value=1)
+        num_banos = st.number_input(
+            "Baños", min_value=1, max_value=10, value=1,
+            help="El modelo entrenado no aprendió a usar esta variable (importancia 0 %), "
+                 "por eso cambiarla no altera el precio. Se usa para las fotos referenciales.",
+        )
     with f4:
         surface_covered_raw = st.number_input(
             "Sup. cubierta (m²)", min_value=0.0, max_value=5000.0, value=None, step=5.0,
-            placeholder="Opcional",
-            help="Déjalo vacío si no la conoces: el modelo la imputa con la mediana de entrenamiento.",
+            placeholder="= sup. total",
+            help="Es la variable que más pesa en el modelo. Si la dejas vacía se asume igual "
+                 "a la superficie total.",
         )
 
     with st.expander("Más filtros · ubicación exacta (opcional)"):
@@ -368,8 +429,9 @@ with st.container(key="search_card"):
             lon = st.number_input("Longitud", min_value=-74.0, max_value=-53.0, value=None,
                                   format="%.5f", placeholder="Ej. -58.43000")
         st.caption(
-            "Si no indicas coordenadas, el pipeline usa la mediana del entrenamiento. "
-            "Las coordenadas mejoran la estimación porque el modelo usa la ubicación geográfica."
+            "Si no indicas coordenadas se usan las de la ciudad principal de la provincia elegida "
+            "(por ejemplo, Mendoza capital o Río Gallegos). Las coordenadas exactas mejoran la "
+            "estimación porque el modelo aprende la ubicación sobre todo con latitud y longitud."
         )
 
 
@@ -394,11 +456,18 @@ if calcular:
         st.session_state.resultado = None
     else:
         tipo = TIPOS[tipo_label]
+        coords_usuario = lat is not None
+        if coords_usuario:
+            lat_m, lon_m = float(lat), float(lon)
+        elif provincia in ZONAS:
+            lat_m, lon_m = ZONAS[provincia][0], ZONAS[provincia][1]
+        else:
+            lat_m = lon_m = np.nan
         fila = {
             "surface_total_in_m2": float(surface_total),
-            "surface_covered_in_m2": np.nan if surface_covered_raw is None else float(surface_covered_raw),
-            "lat": np.nan if lat is None else float(lat),
-            "lon": np.nan if lon is None else float(lon),
+            "surface_covered_in_m2": float(surface_total if surface_covered_raw is None else surface_covered_raw),
+            "lat": lat_m,
+            "lon": lon_m,
             "Num_Banos": int(num_banos),
             "Num_Ambientes": int(num_ambientes),
             "Tipo_Propiedad_Limpia": tipo,
@@ -413,7 +482,10 @@ if calcular:
             pred = float(modelo.predict(X)[0])
             if not math.isfinite(pred):
                 raise ValueError("El modelo devolvió un valor no finito.")
-            st.session_state.resultado = {"pred": pred, "fila": fila, "tipo_label": tipo_label, "X": X}
+            st.session_state.resultado = {
+                "pred": pred, "fila": fila, "tipo_label": tipo_label, "X": X,
+                "coords_usuario": coords_usuario, "cubierta_asumida": surface_covered_raw is None,
+            }
         except Exception as exc:  # noqa: BLE001 - se muestra al usuario
             st.session_state.resultado = None
             st.error("No se pudo generar la predicción con el modelo cargado.")
@@ -438,13 +510,15 @@ else:
     zona = fila["state_name"] if isinstance(fila["state_name"], str) else "Provincia no indicada"
     por_m2 = pred / fila["surface_total_in_m2"]
     cubierta = (
-        f'{fila["surface_covered_in_m2"]:.0f} m² cub.'
-        if not math.isnan(fila["surface_covered_in_m2"]) else "sup. cubierta no indicada"
+        f'{fila["surface_covered_in_m2"]:.0f} m² cub. (= total, asumida)'
+        if res["cubierta_asumida"] else f'{fila["surface_covered_in_m2"]:.0f} m² cub.'
     )
-    coords_txt = (
-        f'Coordenadas {fila["lat"]:.4f}, {fila["lon"]:.4f}'
-        if not math.isnan(fila["lat"]) else "Sin coordenadas exactas"
-    )
+    if res["coords_usuario"]:
+        coords_txt = f'Coordenadas {fila["lat"]:.4f}, {fila["lon"]:.4f}'
+    elif zona in ZONAS:
+        coords_txt = f"Ubicación aprox.: {ZONAS[zona][4]}"
+    else:
+        coords_txt = "Sin coordenadas"
 
     col_res, col_side = st.columns([2.3, 1], gap="large")
     with col_res:
@@ -487,6 +561,20 @@ else:
         st.metric("Precisión media del modelo (MAE)", fmt_usd(CV_MAE))
         st.metric("R² en validación cruzada", f"{CV_R2:.2f}")
         st.caption("El error crece en alquileres de precio muy alto, que son poco frecuentes en los datos.")
+        pesos = importancias_agrupadas(load_model(str(MODEL_PATH)))
+        if pesos:
+            filas_html = "".join(
+                f'<div class="imp"><div class="imp-top"><span>{esc(nombre)}</span>'
+                f"<b>{valor * 100:.0f} %</b></div>"
+                f'<div class="imp-bar"><i style="width:{max(valor * 100, 0.5):.1f}%"></i></div></div>'
+                for nombre, valor in pesos
+            )
+            st.markdown(
+                '<div class="imp-box"><div class="imp-title">¿Qué pesa en el precio?</div>'
+                f"{filas_html}<div class=\"imp-note\">Importancia de cada variable en el modelo "
+                "entrenado. Las que marcan 0 % no cambian la estimación.</div></div>",
+                unsafe_allow_html=True,
+            )
 
     # ---------------- Galería de fotos referenciales ---------------- #
     fotos = armar_galeria(fila["Tipo_Propiedad_Limpia"], fila["Num_Ambientes"], fila["Num_Banos"], lugar)
@@ -519,10 +607,11 @@ else:
                    "no corresponden a la vivienda real.")
 
     # ---------------- Mapa de Google Maps ---------------- #
-    consulta, zoom = consulta_maps(fila)
+    consulta, zoom = consulta_maps(fila, res["coords_usuario"])
     q = urllib.parse.quote(consulta)
+    subtitulo = consulta if res["coords_usuario"] else f"{lugar} · {consulta}"
     st.markdown(
-        f'<div class="section-title">Ubicación <span class="sub">{esc(consulta)}</span></div>',
+        f'<div class="section-title">Ubicación <span class="sub">{esc(subtitulo)}</span></div>',
         unsafe_allow_html=True,
     )
     maps_embed = f"https://maps.google.com/maps?q={q}&z={zoom}&hl=es&output=embed"
@@ -534,8 +623,9 @@ else:
     st.markdown(
         f'<a class="maps-link" href="https://www.google.com/maps/search/?api=1&query={q}" '
         'target="_blank" rel="noopener">Abrir en Google Maps ↗</a>'
-        + ("" if not math.isnan(fila["lat"]) else
-           '<span class="maps-note"> · Ubicación general de la localidad, no la dirección exacta.</span>'),
+        + ("" if res["coords_usuario"] else
+           '<span class="maps-note"> · Vista general de la provincia o zona elegida, '
+           "no la dirección exacta.</span>"),
         unsafe_allow_html=True,
     )
 
